@@ -1,5 +1,5 @@
 ##9/1/2015
-**First ZVerse Team meeting **
+**First ZVerse Team meeting**
 
 Team Members: 
 Alexa Breeland (editor)
