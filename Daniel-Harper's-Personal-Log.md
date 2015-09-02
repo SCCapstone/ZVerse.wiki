@@ -7,5 +7,6 @@ Roles as currently established (adding/editing will undoubtedly occur)
 * Captain - Sagar Mistry 
 * Editor - Alexa Breeland
 * Client Representative - Ming Wong
+
 Communicate any conflicts through Groupme, most notably meeting attendance issues.
 
