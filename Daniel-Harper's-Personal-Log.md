@@ -1,5 +1,5 @@
-### 9/1/2015
-The team's first meeting
+### 9/1/2015 -- Team Established And The Team's First Meeting
+First Meeting Summary:
 
 The team meeting standard time is Tuesdays at 5:30 pm in the Reading Room. Optional meetings on Thursdays at the same time and place. 
 
