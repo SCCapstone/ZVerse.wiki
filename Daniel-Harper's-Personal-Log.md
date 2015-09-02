@@ -2,6 +2,13 @@
 ###Team Established And The Team's First Meeting
 First Meeting Summary:
 
+Team Members (alphabetical):
+* Alexa Breeland
+* Chris Clymer
+* Daniel Harper
+* Sagar Mistry
+* Ming Wong
+
 The team meeting standard time is Tuesdays at 5:30 pm in the Reading Room. Optional meetings on Thursdays at the same time and place. 
 
 Professor meetings will be every other Monday or Wednesday (dependent on Professors Vidal's choice).
