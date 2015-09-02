@@ -1,7 +1,7 @@
 ##9/1/2015
 **First ZVerse Team meeting**
 
-Team Members: 
+Team Members:  
 Alexa Breeland (editor)  
 Chris Clymber  
 Daniel Harper  
