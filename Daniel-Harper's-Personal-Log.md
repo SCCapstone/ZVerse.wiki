@@ -14,4 +14,4 @@ Roles as currently established (adding/editing will undoubtedly occur)
 
 Communicate any conflicts through Groupme, most notably meeting attendance issues.
 
-My personal contribution for first meeting: Establishing the Team's slack channel. Chris did the integration due to my multiple Github repositories causing interference
+My personal contribution for first meeting: Establishing the team's Slack channel. Chris did the integration due to my multiple Github repositories causing interference
