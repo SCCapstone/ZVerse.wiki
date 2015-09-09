@@ -11,3 +11,4 @@ For next meeting:
 
 * Rough Design milestone.
 * Figure out technology stack, ask client.
+* Start learning about your chosen platform, do tutorials.
