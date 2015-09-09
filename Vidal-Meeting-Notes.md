@@ -2,10 +2,13 @@
 
 Will meet with client tomorrow.
 
-laravel- php
-google app engine- Python & Java
-Rails
-node.js meteor.js
+Common frameworks:
+* laravel- php
+* google app engine- Python & Java
+* Rails
+* node.js meteor.js
+
+See [hotframeworks](http://hotframeworks.com/) for the current top-10 list.
 
 For next meeting:
 
