@@ -1,3 +1,18 @@
+# 9/10/2015
+###Initial Meeting with our client (ZVerse)
+They gave the team a small demo of two apps and outlined 3 possible projects for us to work on (personal interpretation, I need to confirm with team and client)
+*Brick App - We are to build a user interface for their Brick App that would update the product rendering up-to-date with what the client types in the configurations
+*Logo App - We are to build a user interface for their Logo App that would create a more seamless and positive user experience
+*Quote Engine - We are to design an algorithm/software to take a rendered model from the Logo app and accurately give an estimation of the final cost of the product
+
+Team meeting tomorrow after classes in the reading room (specific time is tbd through Groupme). At this meeting we need to identify which project(s) we are going to work on. Due to user interfaces possibly being light in the cost of time, we may decide to approach multiple projects across the two semesters we have for development.
+
+# 9/9/2015
+###First Meeting with Professor Vidal
+We confirmed that the entire team is meeting with the client tomorrow (9/10/2015)
+
+Vidal made sure to point out that we need have an idea for our technology stack and deliverables for our next meeting two weeks from now
+
 # 9/1/2015
 ###Team Established And The Team's First Meeting
 First Meeting Summary:
