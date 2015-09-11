@@ -1,0 +1,3 @@
+![Patricia Holm](http://cafnr.missouri.edu/images/grad/food-sci-grad-student.jpg)
+
+Patricia Holm is a 23 year old senior at Missouri University. She is a straight A honor student, a double major in Sociology and Economics, and is the president of the student body. She has many family ties to the university as both her parents are alumni and her younger brother is beginning his college career next year and Missouri University. Her family has purchased a commemorative brick for her incredible accomplishments at the university and wants to get a replica brick for her to keep. They will use our interface to pre-render the replica brick, with custom text, and order it on the same screen in a streamlined manner. 
