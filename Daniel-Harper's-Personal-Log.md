@@ -1,3 +1,6 @@
+# 9/11/2015
+###Milestone Four Deliverables
+Created the Persona #3 for the Milestone #4 deliverable.
 # 9/10/2015
 ###Initial Meeting with our client (ZVerse)
 They gave the team a small demo of two apps and outlined 3 possible projects for us to work on (personal interpretation, I need to confirm with team and client)
