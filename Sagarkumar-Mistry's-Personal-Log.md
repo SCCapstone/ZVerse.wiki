@@ -1,13 +1,12 @@
 **September, 10 2015: First Meeting with the Client**
 
-Today was the first meeting with client. We were introduced to John Carrington and Shams Syed. Mr Carrington is the overall lead while Mr. Syed is the person in charge of coding materials related to all the projects. 
-Mr. Carrington provided some background information about the company as well as their clientele. 
-
-Mr. Carrington then went onto discuss the current projects under works and provided the team with options on which one to choose. The team discussed the various available projects and ultimately arrived at the decision of working on the Brick project which is related to creating real-time User Interface. 
+I, along with team, met with the client today and discussed all the details about the company and the projects. I also contributed to the discussion to finalize which project to choose out of the all the options given. I also completed Project Description for the Milestone four. 
 
 **September, 09 2015: First Meeting with Professor Vidal**
 
 First meeting with professor Vidal to discuss the project status. The main discussion topics in this meeting was to discuss about the project details. Professor Vidal also provided valuable information regarding meeting with the client and what questions to ask .
+
+I went to the meeting with Professor Vidal and discussed with the team to meet up tomorrow for the client meeting. 
 
 **September, 01 2015: First Meeting for ZVerse Group**
 
