@@ -1,3 +1,12 @@
+## 9/14/2015
+
+### Meeting with Client
+
+The whole group showed up to attend our first client meeting. The client gave us some new projects to choose from, and we decided to pursue the brick app. This will be a user friendly app that shows three lines of text on a brick (that looks like it's engraved) as the user enters it in real time. We will be using WebGL, but have not decided on a framework for the UI yet.
+
+I watched the required lectures and started research after hearing back from the client in Ming's email.
+
+
 ## 9/1/2015
 
 ### First Team Meeting
