@@ -1,5 +1,5 @@
 ## 9/10/2015
-**First Meeting with the ZVerse client **
+**First Meeting with the ZVerse client**
 I arrived with the team to meet with client. The client described the company's mission and gave us several projects to choose. I contributed in deciding which project was more suitable for our team. Afterwards, I sent an email to the client about our decision and clarified with the client about the programming languages we would be using. I also watched the Design Project Lecture, which was helpful for me to complete the Persona # 1 for the Milestone Four. 
 
 ## 9/9/2015
