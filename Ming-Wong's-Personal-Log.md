@@ -1,5 +1,5 @@
 ## 9/17/2015
-**Team Meeting **
+**Team Meeting **  
 I reminded the team about the due dates about the rough designs. I discussed with the team about certain aspects about the designs. 
 
 ## 9/10/2015
