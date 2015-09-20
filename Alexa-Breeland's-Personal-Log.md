@@ -1,5 +1,5 @@
 ##9/18/2015
-I watched the design principles lecture, I will suggest to the team we revisit this lecture frequently throughout the design process as it will become increasingly helpful as we design the more detailed rendering of the app. I also did a rough sketch of the app for this week. 
+I watched the design principles lecture, I will suggest to the team we revisit this lecture frequently throughout the design process as it will become increasingly helpful as we design the more detailed rendering of the app. I also did a rough sketch of the app for this week and downloaded the github desktop version for Mac. 
 
 ##9/11/2015
 ###Meeting with client
