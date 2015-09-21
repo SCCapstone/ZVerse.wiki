@@ -1,3 +1,7 @@
+**Week of September, 14 2015:**
+
+Researched various languages that will be primarily used on this project. 
+
 **September, 10 2015: First Meeting with the Client**
 
 I, along with team, met with the client today and discussed all the details about the company and the projects. I contributed to the discussion to finalize which project to choose out of the all the options given. I also watched all the required lectures as well as completed Project Description for the Milestone four. 
