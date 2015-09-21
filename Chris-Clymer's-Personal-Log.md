@@ -1,3 +1,11 @@
+## 9/21/2015
+
+### Milestone 5
+
+This week the group met to discuss our rough design options and what we need to research.
+I watched the Design Principles lecture and completed Rough Design #3.
+
+
 ## 9/14/2015
 
 ### Meeting with Client
