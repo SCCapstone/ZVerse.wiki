@@ -10,6 +10,7 @@ Client uses ASP.Net so, we are going with that.
 For next meeting:
 
 * Learn [ASP.Net](http://www.asp.net/mvc/overview). This will take long. Start one.
+* Everyone should have an Asp.net Hello World running in their laptop. 
 
 Answer these questions:
 
