@@ -1,3 +1,6 @@
+**Week of September, 21 2015:**
+I researched ASP.NET and also Installed the ASP.NET IDE on my computer. 
+
 **Week of September, 14 2015:**
 
 Researched various languages that will be primarily used on this project. 
