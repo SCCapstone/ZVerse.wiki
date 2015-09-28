@@ -1,3 +1,6 @@
+## 9/25/2015
+I researched the languages we need to use for our project. I also learned to use the balsamiq software. I made the detailed design in Milestone #6 for the team.  
+
 ## 9/17/2015
 **Team Meeting**   
 I reminded the team about the due dates about the rough designs. I discussed with the team about certain aspects about the designs. 
