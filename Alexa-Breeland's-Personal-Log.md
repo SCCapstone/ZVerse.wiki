@@ -1,3 +1,6 @@
+##9/27/2015
+I started researching WebGL.
+
 ##9/20/2015
 I watched the design principles lecture, I will suggest to the team we revisit this lecture frequently throughout the design process as it will become increasingly helpful as we design the more detailed rendering of the app. I did Rough Design #2 and downloaded the github desktop version for Mac.
 
