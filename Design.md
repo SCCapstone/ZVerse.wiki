@@ -3,11 +3,11 @@
 
 ![](Images/DefaultScreen.png)
 
-When the user wants to order a brick replica, this is the default screen the users see. There are three dropdown boxes for the user to choose the school, the brick choice, and the size of the brick. There are also a related list of items at the bottom, which is similar to the current ZVerse model. 
+When the user wants to order a brick replica, this is the default screen the user sees. There are three dropdown boxes for the user to choose the school, the brick choice, and the size of the brick. At the bottom of the webpage, there is also a related list of items that user can click. 
 
 ### Screen While Typing
 
 ![](Images/ScreenWithTyping.png)
 
-There is also a text rendering feature on the brick. When the user type into the text box, the window will displayed the same text on the brick in real time. There is also a way to move the brick inside the window. If the user is done typing, the user can click the checkout button that will bring to ZVerse order page. 
+A text-rendering feature is implemented on the 3-D brick in the window console. When the user types something into the text box, the window will display the same text on the brick in real time. There is also a way to move the brick inside the window. If the user is done typing, the user can click on the checkout button that leads to the ZVerse order page. 
 
