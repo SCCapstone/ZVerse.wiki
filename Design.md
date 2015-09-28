@@ -5,7 +5,7 @@
 
 When the user wants to order a brick replica, this is the default screen the user sees. There are three dropdown boxes for the user to choose the school, the brick choice, and the size of the brick. At the bottom of the webpage, there is also a related list of items that user can click. 
 
-### Screen While Typing
+### Screen During Typing
 
 ![](Images/ScreenWithTyping.png)
 
