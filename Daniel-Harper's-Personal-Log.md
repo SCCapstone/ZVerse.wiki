@@ -1,3 +1,9 @@
+# 10/3/2015
+Have begun watching ASP.net videos to study ASP usage
+Deliverable contributions this week: none
+# 9/26/2015
+Have installed ASP.net
+Deliverable contributions this week: none
 # 9/19/2015
 ###Milestone Five Deliverables
 Completed Rough Design #1
