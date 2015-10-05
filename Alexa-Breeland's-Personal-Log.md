@@ -1,3 +1,6 @@
+##10/4/2015
+I had an exam in every class, didn't get much else done. Helped the group decide to use blender and made sure I had it installed. I communicated with Ryan Austin and requested account access to the site for Windows download.
+
 ##9/27/2015
 I started researching WebGL.
 
