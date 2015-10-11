@@ -1,3 +1,11 @@
+**Week of October, 4 2015:**
+
+Due to Flood events was not able to complete much but continued to work on blender and ASP.NET
+
+**Week of September, 21 2015:**
+
+I continue to learn more about ASP.NET and also learning more about Blender. 
+
 **Week of September, 21 2015:**
 I researched ASP.NET and also Installed the ASP.NET IDE on my computer. 
 
