@@ -1,5 +1,9 @@
 **Week of October, 4 2015:**
 
+Assisted with the requirements page. 
+
+**Week of October, 4 2015:**
+
 Due to Flood events was not able to complete much but continued to work on blender and ASP.NET. I watched the development methodologies to lecture. 
 
 **Week of September, 21 2015:**
