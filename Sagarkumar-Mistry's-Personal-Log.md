@@ -1,6 +1,5 @@
 **Week of October, 4 2015:**
 
-Assisted with the requirements page. 
 
 **Week of October, 4 2015:**
 
