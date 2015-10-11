@@ -1,3 +1,6 @@
+##10/11/2015
+I started the functional requirements document for the team.
+
 ##10/4/2015
 I had an exam in every class, didn't get much else done. Helped the group decide to use blender and made sure I had it installed. I communicated with Ryan Austin and requested account access to the site for Windows download.
 
