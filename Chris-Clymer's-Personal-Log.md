@@ -1,3 +1,9 @@
+## 10/12/2015
+
+I have been researching and watching videos on ASP.net and installed Blender.
+I also watched the Development Methodologies Lecture.
+
+
 ## 9/21/2015
 
 ### Milestone 5
