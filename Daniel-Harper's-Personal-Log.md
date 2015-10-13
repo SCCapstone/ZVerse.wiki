@@ -1,3 +1,13 @@
+# 10/17/2015
+###Team Meeting (10/10/2015) - Milestone Seven
+* The team reviewed the requirements list started by Alexa (absent for women's conference). We decided to take her list and make it more detailed. We also emailed the client after not receiving a reply to our previous email. The email this time was updated with more current questions.
+* Deliverables Contributions this week: Most of new requirements page (milestone #7), led team meeting, photo-shopped our project design page into a single image to give to client for review. 
+
+# 10/10/2015
+###Flood Week
+* Created HelloWorld html page using Visual Studio 2015 in conjunction with ASP.net. Have been unable to get it to render through the software.
+* Deliverable Contributions this week: none
+
 # 10/3/2015
 Have begun watching ASP.net videos to study ASP usage
 
