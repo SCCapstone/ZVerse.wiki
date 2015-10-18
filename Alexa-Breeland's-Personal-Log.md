@@ -1,3 +1,6 @@
+##10/18/2015
+I represented USC at the Grace Hopper conference and wasn't able to attend the team meeting. I went through the design pattern lecture and looked over the design patterns wikipedia page linked in the lecture.
+
 ##10/11/2015
 I started the functional requirements document for the team.
 
