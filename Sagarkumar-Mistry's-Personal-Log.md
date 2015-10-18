@@ -1,6 +1,6 @@
 **Week of October, 18 2015:**
-I watched the design patterns lecture. 
 
+I watched the design patterns lecture. 
 
 **Week of October, 4 2015:**
 
