@@ -1,9 +1,10 @@
-**Week of October, 4 2015:**
+**Week of October, 18 2015:**
+I watched the design patterns lecture. 
 
 
 **Week of October, 4 2015:**
 
-Due to Flood events was not able to complete much but continued to work on blender and ASP.NET. I watched the development methodologies to lecture. 
+Due to Flood events was not able to complete much but continued to work on blender and ASP.NET. I watched the development methodologies to lecture. Met with the team and assisted with completing the requirements list. Also emailed the client updating them about the progress as well as requesting several essential documents. 
 
 **Week of September, 21 2015:**
 
