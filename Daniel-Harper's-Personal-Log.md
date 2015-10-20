@@ -1,3 +1,10 @@
+# 10/24/2015
+###Milestone Eight Post (10/19/2015)
+* Posted draft at request of team due to no changes at this time and to meet the deadline
+
+###Milestone Eight Draft (10/18/2015)
+* Started the draft for the milestone #8 and emailed the sharing link to the rest of the team for input
+
 # 10/17/2015
 ###Team Meeting (10/10/2015) - Milestone Seven
 * The team reviewed the requirements list started by Alexa (absent for women's conference). We decided to take her list and make it more detailed. We also emailed the client after not receiving a reply to our previous email. The email this time was updated with more current questions.
