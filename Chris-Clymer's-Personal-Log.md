@@ -1,3 +1,8 @@
+## 10/19/2015
+
+I watched the Design Patterns lecture and created a ASP.NET Hello World 
+
+
 ## 10/12/2015
 
 I have been researching and watching videos on ASP.net and installed Blender.
