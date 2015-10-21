@@ -1,3 +1,27 @@
+### Oct 21
+
+Sagar did not attend.
+
+Client likes to use OBJ format. 
+
+[OBJ viewer](http://masc.cs.gmu.edu/wiki/GViewer)
+
+Options:
+
+1. Using obj viewer above, and add letter to .obj file at runtime. For this we will need a library that can parse obj file and modify it programmatically (ASP, C#).
+2. Get 2D view of brick, then use HTML to put letter on top.
+3. [three.js](http://threejs.org/docs/#Reference/Core/Object3D) might be able to read OBJ files? If so, we can read the object into memory and then add letters to the model in memory. You will then display it. 
+
+For December demo:
+
+1. Deployed ASP.NET app, on the Internet.
+2. Should list products
+3. Show a 3D model: use 3rd party viewer
+
+For next meeting:
+
+* Source control milestone: everyone push/pull/commit/run from github
+
 ### Sep 23
 
 Brick file?
