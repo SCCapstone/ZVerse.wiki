@@ -6,6 +6,8 @@ Client likes to use OBJ format.
 
 [OBJ viewer](http://masc.cs.gmu.edu/wiki/GViewer)
 
+**check out Bridgette's recommendations in your Slack channel**
+
 Options:
 
 1. Using obj viewer above, and add letter to .obj file at runtime. For this we will need a library that can parse obj file and modify it programmatically (ASP, C#).
