@@ -1,3 +1,6 @@
+##10/25/2015  
+Still trying to work with Dr. Vidal and Ryan Austin to get my Visual Studio working properly, Windows environment is properly installed with some settings altered at Dr Vidal's suggestion. Emailed the clients and asked for a meeting this week, waiting to hear back from them.
+
 ##10/18/2015
 I represented USC at the Grace Hopper conference and wasn't able to attend the team meeting. I went through the design pattern lecture and looked over the design patterns wikipedia page linked in the lecture.
 
