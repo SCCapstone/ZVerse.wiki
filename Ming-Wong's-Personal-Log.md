@@ -1,3 +1,10 @@
+##10/23/2015
+Install Asp.net 
+Run helloWord program. 
+
+## 10/14/2015
+Go over some WebGL tutorials. 
+
 ## 9/25/2015
 I researched the languages we need to use for our project. I also learned to use the balsamiq software. I made the detailed design in Milestone #6 for the team.  
 
