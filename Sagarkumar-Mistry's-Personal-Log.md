@@ -1,6 +1,10 @@
+**Week of October, 25 2015:**
+
+I continue to work with Visual Studios as well as Blender, getting used to the application. I also met with the team to discuss the milestone due for the next week. 
+
 **Week of October, 18 2015:**
 
-I watched the design patterns lecture. 
+I watched the design patterns lecture. Installed Visual Studios IDE and Worked on the Hello World program. 
 
 **Week of October, 4 2015:**
 
