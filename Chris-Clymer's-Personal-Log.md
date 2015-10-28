@@ -1,3 +1,9 @@
+## 10/26/2015
+
+I'm continuing to learn about ASP.NET. I watched the Git and GitHub video for the next milestone.
+The group is still waiting to hear back from our client.
+
+
 ## 10/19/2015
 
 I watched the Design Patterns lecture and created a ASP.NET Hello World 
