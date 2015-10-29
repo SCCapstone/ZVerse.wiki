@@ -1,3 +1,6 @@
+# 10/31/2015
+###Team Meeting (10/27/2015)
+* Created initial commit, push, and pull to begin Github repository
 # 10/24/2015
 ###Milestone Eight Post (10/19/2015)
 * Posted draft at request of team due to no changes at this time and to meet the deadline
