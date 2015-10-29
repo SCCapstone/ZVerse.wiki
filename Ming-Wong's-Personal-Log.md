@@ -1,9 +1,18 @@
-##10/23/2015
+##10/27/2015
+I have cloned the github repository into my local machine. I also push and commit change into the local branch and the master branch. 
+
+##10/20/2015
 Install Asp.net 
 Run helloWord program. 
 
-## 10/14/2015
+## 10/13/2015
+Meeting to review the requirement list. We email the client. I contribute in making the requirement list and adding changes to the email for the client. 
+
+##10/7/2015
 Go over some WebGL tutorials. 
+
+##10/1/2015
+Exams time, did not accomplish much that week. 
 
 ## 9/25/2015
 I researched the languages we need to use for our project. I also learned to use the balsamiq software. I made the detailed design in Milestone #6 for the team.  
