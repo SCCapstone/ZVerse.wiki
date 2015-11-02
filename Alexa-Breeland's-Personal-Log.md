@@ -1,3 +1,6 @@
+##11/1/2015
+Emailed the clients again to set up a meeting, since they never responded. Scheduled a meeting for Friday to get the required files we need to begin the project. Got a remote connection set up to be able to access Visual Studio. Met with the team, started a personal git branch, sent a pull request and merged my branch, got Git Desktop working. 
+
 ##10/25/2015  
 Still trying to work with Dr. Vidal and Ryan Austin to get my Visual Studio working properly, Windows environment is properly installed with some settings altered at Dr Vidal's suggestion. Emailed the clients and asked for a meeting this week, waiting to hear back from them.
 
