@@ -1,3 +1,7 @@
+**Week of October, 01 2015:**
+
+I met with the team. Started working on Git hub functionality. Meeting with the Client next Monday to receive important project paperwork and discuss project status. 
+
 **Week of October, 25 2015:**
 
 I continue to work with Visual Studios as well as Blender, getting used to the application. I also met with the team to discuss the milestone due for the next week. 
