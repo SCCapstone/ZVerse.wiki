@@ -1,3 +1,24 @@
+### Nov 4
+
+Sagar did not attend.
+
+Need to remove .vs from git.
+git rm -r .vs
+git add -A .
+git commit -m "getting rid of .vs"
+add a .gitignore [file](https://github.com/github/gitignore/blob/master/VisualStudio.gitignore)
+git push
+
+Current code puts up hello world.
+
+[vs online](https://www.visualstudio.com/)
+
+Client has not released 3D model. If you can't get the model, just find out what format the model is in and use some other model using the same format.
+
+For next meeting:
+
+* Demo: have database working (show list), integrate 3D library.
+
 ### Oct 21
 
 Sagar did not attend.
@@ -16,7 +37,7 @@ Options:
 
 For December demo:
 
-1. Deployed ASP.NET app, on the Internet.
+1. Deployed ASP.NET app, on the Internet. (azure)
 2. Should list products
 3. Show a 3D model: use 3rd party viewer
 
