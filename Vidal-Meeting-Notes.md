@@ -15,6 +15,8 @@ Current code puts up hello world.
 
 Client has not released 3D model. If you can't get the model, just find out what format the model is in and use some other model using the same format.
 
+Team is running behind.
+
 For next meeting:
 
 * Demo: have database working (show list), integrate 3D library.
