@@ -1,3 +1,8 @@
+# 11/07/2015
+###gitignore file, .vs folder
+* Created and implemented gitignore file, removed .vs folder from personal and master branch
+* Personal branch builds, but master fails to build. Personal branch fails to build if master branch is attempted. Hoping feedback on other team members' builds will help solve issue.
+
 # 10/31/2015
 ###Team Meeting (10/27/2015)
 * Created initial commit, push, and pull to begin Github repository
