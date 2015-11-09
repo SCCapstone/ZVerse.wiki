@@ -1,3 +1,6 @@
+##11/8/2015
+Had to email the clients a few more times, settled on a meeting this Monday. More issues with the remote connection and accessing Visual Studio, had more communication with Ryan Austin in an attempt to get the remote to work, worked together to figure out how to get it to stop crashing. Picked up a Windows laptop in an attempt to be able to access Visual Studio from home. Tried Visual Studio online, appears to be a place where you can store your work but must still open in Visual Studio.
+
 ##11/1/2015
 Emailed the clients again to set up a meeting, since they never responded. Scheduled a meeting for Friday to get the required files we need to begin the project. Got a remote connection set up to be able to access Visual Studio. Met with the team, started a personal git branch, sent a pull request and merged my branch, got Git Desktop working. 
 
