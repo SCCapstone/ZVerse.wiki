@@ -1,3 +1,7 @@
+**Week of October, 09 2015:**
+
+Met with the client to talk about the project and give current update. Able to get all the answers from the client along with all the necessary files and documents to start focusing on coding part of the project. 
+
 **Week of October, 01 2015:**
 
 I met with the team. Started working on Git hub functionality. Meeting with the Client next Monday to receive important project paperwork and discuss project status. 
