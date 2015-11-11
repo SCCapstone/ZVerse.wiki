@@ -1,3 +1,6 @@
+##11/15/2015
+Worked on getting rid of a runtime error, messaged another team doing visual studio for guidance. Went to see Vidal for an hour to try to get general help on the project. Looked up 3D libraries and integration techniques, considered Visual Studio Model Editor, appears to only work in Visual Studio, probably not an option for us. Will work on ASP.Net deployed web app.
+
 ##11/8/2015
 Had to email the clients a few more times, settled on a meeting this Monday. More issues with the remote connection and accessing Visual Studio, had more communication with Ryan Austin in an attempt to get the remote to work, worked together to figure out how to get it to stop crashing. Picked up a Windows laptop in an attempt to be able to access Visual Studio from home. Tried Visual Studio online, appears to be a place where you can store your work but must still open in Visual Studio.
 
