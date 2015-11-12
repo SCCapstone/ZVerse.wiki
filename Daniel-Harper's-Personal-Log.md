@@ -1,5 +1,10 @@
+# 11/14/2015
+###Team Meeting (11/10/2015)
+* Chris was absent due to illness
+* Sagar and I stayed a bit late and fixed the master branch so that it would build properly
+
 # 11/07/2015
-###gitignore file, .vs folder
+###gitignore file, .vs folder (11/06/2015)
 * Created and implemented gitignore file, removed .vs folder from personal and master branch
 * Personal branch builds, but master fails to build. Personal branch fails to build if master branch is attempted. Hoping feedback on other team members' builds will help solve issue.
 
