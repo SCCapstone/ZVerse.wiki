@@ -1,3 +1,12 @@
+## 11/13/2015
+I research and find out that the current asp.net 5 project file we have in our repository is still in beta phase and have minimal document. Both Alexa and I seems to have runtime error running asp.net 5, so I decide to implement using asp.net 4.5.2 framework. I found no problem when I switch over to version 4.5.2. Daniel and I meet together to replace the new 5.0 solution project file on github with 4.5.2. 
+
+## 11/11/2015
+Keep getting a runtime error when I run asp.net project. I attend the team meeting to fix github issues in merging between local and remote repository branches. 
+
+## 11/4/2015
+We try to email the client to set up a meeting. I made suggestions for the email. I beging installing Visaul Studio and asp.net on my desktop. 
+
 ##10/27/2015
 I have cloned the github repository into my local machine. I also push and commit change into the local branch and the master branch. 
 
