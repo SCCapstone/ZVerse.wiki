@@ -1,5 +1,7 @@
 ## 11/13/2015
-I research and find out that the current asp.net 5 project file we have in our repository is still in beta phase and have minimal document. Both Alexa and I seems to have runtime error running asp.net 5, so I decide to implement using asp.net 4.5.2 framework. I found no problem when I switch over to version 4.5.2. Daniel and I meet together to replace the new 5.0 solution project file on github with 4.5.2. 
+I research and find out that the current asp.net 5 project file we have in our repository is still in beta phase and have minimal documentation. From stack overflow, other users clearly stated that asp.net 5 should not be used for production. http://stackoverflow.com/questions/31560538/is-asp-net-5-vnext-ready-to-use
+
+Both Alexa and I seems to have runtime error running asp.net 5, so I decide to implement using asp.net 4.5.2 framework. I found no problem when I switch over to version 4.5.2. Daniel and I met together to replace the new 5.0 solution project file on github with 4.5.2. 
 
 ## 11/11/2015
 Keep getting a runtime error when I run asp.net project. I attend the team meeting to fix github issues in merging between local and remote repository branches. 
