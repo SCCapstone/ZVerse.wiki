@@ -1,3 +1,15 @@
+## 11/13/2015
+
+I met with Daniel to make sure I could pull the updated files from github and run the older version in visual studio (4.5.2). I am working on creating a database in ASP.NET for our demo.
+
+
+## 11/9/2015
+
+Met with the client to discuss the project and what our next steps should be. They gave us the necessary files and told us what their main focus was (the 3d brick model).
+
+Still getting familiar with github
+
+
 ## 10/26/2015
 
 I'm continuing to learn about ASP.NET. I watched the Git and GitHub video for the next milestone.
