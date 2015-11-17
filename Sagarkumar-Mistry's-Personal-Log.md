@@ -1,3 +1,7 @@
+**Week of November, 15 2015:**
+
+Worked on the code to parse OBJ file. This would allow us to display the model on the website which is majority of the work. 
+
 **Week of November, 09 2015:**
 
 Met with the client to talk about the project and give current update. Able to get all the answers from the client along with all the necessary files and documents to start focusing on coding part of the project. Met with the team, figured out the errors associated with the master branch. The master is working now. Started working on how to parse the obj file. 
