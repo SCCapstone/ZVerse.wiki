@@ -1,3 +1,12 @@
+### Nov 18
+
+Demo: pulls products from database, shows a static page with a rotating cube.
+
+Deployment works, not demoed.
+
+Basics of final demo are there. It would be good to show products page, then user clicks on a product, then product page shows details and a rotating brick.
+
+
 ### Nov 4
 
 Sagar did not attend.
