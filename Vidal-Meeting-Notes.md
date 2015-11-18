@@ -6,6 +6,8 @@ Deployment works, not demoed.
 
 Basics of final demo are there. It would be good to show products page, then user clicks on a product, then product page shows details and a rotating brick.
 
+Update architecture document: to include URLs and database schema.
+
 
 ### Nov 4
 
