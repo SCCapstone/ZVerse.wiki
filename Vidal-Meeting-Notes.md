@@ -8,6 +8,7 @@ Basics of final demo are there. It would be good to show products page, then use
 
 Update architecture document: to include URLs and database schema.
 
+Recommend: during break I recommend you go back and read a book/do tutorials on .NET MVC development to reinforce what you have learned and better understand how to organize your project code for next semester.
 
 ### Nov 4
 
