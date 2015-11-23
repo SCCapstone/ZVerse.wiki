@@ -1,3 +1,10 @@
+##11/20/2015
+I manage to fit the zverse logo onto the header. The CSS styling would not work on default, so I have to test the pixel dimensions for the logo to fit correctly. I create the first product database with sample data for our project. I also create the first version of the product page.
+
+Some obstacles to overcome: 
+When I try to pull from Sagar branch with the webgl code, it broke my master branch. Since Sagar webgl was contain within one default.aspx page, I decide to overwrite his changes by merging my branch into master. Eventually, after Alexa and Sagar fix the webgl code, I pull it back from master and everything work out fine.Unfortunately, I can only run webgl from the project on ie 11, but not on chrome or firefox on my machine. 
+
+
 ## 11/13/2015
 I research and find out that the current asp.net 5 project file we have in our repository is still in beta phase and have minimal documentation. From stack overflow, other users clearly stated that asp.net 5 should not be used for production. http://stackoverflow.com/questions/31560538/is-asp-net-5-vnext-ready-to-use
 
