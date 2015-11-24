@@ -1,5 +1,9 @@
 **Week of November, 15 2015:**
 
+I was able to get the code which allowed the OBJ and MTL file to load on to the website. I am continuing to work on the code to make it more aesthetically pleasing as well as to fix all the issues with the Visual Studio Browser Emulator. 
+
+**Week of November, 15 2015:**
+
 Worked on the code to parse OBJ file. This would allow us to display the model on the website which is majority of the work. 
 
 **Week of November, 09 2015:**
