@@ -1,3 +1,8 @@
+# 11/21/2014
+###Team Meeting (11/17/2015)
+* The team prepared for meeting with Vidal by merging everyone's work from last week
+* Personal Deliverables: none this week
+
 # 11/14/2015
 ###4.5.2 Update (11/12/2015)
 * Ming and I uploaded a new project file of this older version due to the 5.0 still being in beta phase, minimal documentation, and Ming's computer being un-able to build the 5.0 version. Both the master and my local branches work on my testing. The older version appears to be more stable than the 5.0 version (builds more consistently)
