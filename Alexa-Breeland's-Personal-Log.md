@@ -1,5 +1,5 @@
 ##11/29/2015
-Launched the web app on azure.
+Launched the web app on azure. Emailed microsoft with a question about integrating our database with the launched site.
 
 ##11/22/2015
 My computer crashed for a while, but that allowed me to factory reset it and could finally download the Azure SDK. Paused on setting up Azure, however, because it was not needed in the demo for Wednesday. Went through countless tutorials searching for obj file renderings - I finally got the first cube rendering set up for the demo using three.js and webgl. I had created my Azure account with a different email than my github email, Vidal opened an issue for me to fix my email and I did and closed it. I changed all of the pages in our web app to be updated with information relevant to ZVerse and included accurate links to the real ZVerse web page.
