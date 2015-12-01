@@ -30,7 +30,7 @@ I watched the design patterns lecture. Installed Visual Studios IDE and Worked o
 
 Due to Flood events was not able to complete much but continued to work on blender and ASP.NET. I watched the development methodologies to lecture. Met with the team and assisted with completing the requirements list. Also emailed the client updating them about the progress as well as requesting several essential documents. 
 
-**Week of September, 21 2015:**
+**Week of September, 27 2015:**
 
 I continue to learn more about ASP.NET and also learning more about Blender. 
 
