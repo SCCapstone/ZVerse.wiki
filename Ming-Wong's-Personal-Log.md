@@ -1,3 +1,6 @@
+##11/27/2015 
+I add the the images to the product page. I also keep testing the webgl code. Unfortunately, I still keep getting a black screen. 
+
 ##11/20/2015
 I manage to fit the zverse logo onto the header. The CSS styling would not work on default, so I have to test the pixel dimensions for the logo to fit correctly. I create the first product database with sample data for our project. I also create the first version of the product page.
 
