@@ -1,3 +1,6 @@
+##12/6/2015
+Continued correspondence with Microsoft about database issue. Added website and description to github. Changed the gitignore file. 
+
 ##11/29/2015
 Launched the web app on azure. Emailed microsoft with a question about integrating our database with the launched site.
 
