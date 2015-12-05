@@ -1,3 +1,6 @@
+##12/03/2015
+I generate a product description page for each item. 
+
 ##11/27/2015 
 I add the the images to the product page. I also keep testing the webgl code. Unfortunately, I still keep getting a black screen. 
 
