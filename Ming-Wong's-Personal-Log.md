@@ -1,7 +1,7 @@
 ##12/04/2015
-Sagar, Alexa, Chris, and I met again to try to fix the Azure issue. Alexa tries to follow a Microsoft guy's direction while Sagar and I tries different methods on the web to get the database to work on Azure. We got a lot of false hope, so everyone was quite stressed out. Fortunately, Alexa was able to manage to find a way after four unbearable hours. 
+Sagar, Alexa, Chris, and I met again to try to fix the Azure issue. Alexa tried to follow a Microsoft guy's directions while Sagar and I tried different methods on the web to get the database to work on Azure. We got a lot of false hope during the process, so everyone was quite stressed out. Fortunately, Alexa was able to manage to find a way after four unbearable hours. 
 
-During nighttime, when I pull from master, the local host of database was broken. This was probably due to Sagar and my manipulation of webconfig file during the day. I fix that issue. 
+During nighttime, when I pulled from master, the local host of database was broken. This was probably due to Sagar and my manipulation of the files to test different ways during the day. I fix that issue. 
 
 ##12/02/2015
 I generate a product description page for every item. I also add the url link to each item on my product list page so that it will go its corresponding description page. 
@@ -14,12 +14,12 @@ I had to change the layout of my product list page in order to add the the image
 During the team meeting, no one was able to load my database on local host and keep getting an error message about sql server. It turn out that my sql server version was 2012, so I told everyone to download mysql server express 2012 to see whether it will work or not. Luckily, that process wasn't too difficult and all group members were able to see the database I have created. 
 
 ##11/20/2015
-I manage to fit the zverse logo onto the header. The CSS styling would not work on default, so I have to test the pixel dimensions for the logo to fit correctly. 
+I managed to fit the zverse logo onto the header. The CSS styling would not work on default, so I had to test the pixel dimensions for the logo to fit correctly. 
 
-First, I spent one day thinking about the design for the ZVerse database. Initially, there seem to be a problem generating the database on local host. After some research, I found out I need to fix something in the web.config file. With that issue resolved, I create the first product database with sample data for our project. I also create the first version of the product list page. 
+First, I spent one day thinking about the design for the ZVerse database. Initially, there seemed to be a problem generating the database on local host. After some research, I found out I need to fix something in the web.config file. With that issue resolved, I created the first product database with sample data for our project. I also created the first version of the product list page. 
 
 Some obstacles to overcome: 
-When I try to pull from Sagar branch with the webgl code, it broke my master branch. Since Sagar webgl was contain within one default.aspx page, I decide to overwrite his changes by merging my branch into master. Eventually, after Alexa and Sagar fix the webgl code, I pull it back from master and everything work out fine.Unfortunately, I can only run webgl from the project on ie 11, but not on chrome or firefox on my machine. 
+When I tried to pull from Sagar branch with the webgl code, it broke my master branch. Since Sagar webgl was contained within one default.aspx page, I decided to overwrite his changes by merging my branch into master. Eventually, after Alexa and Sagar fix the webgl code, I pulled it back from master and everything work out fine. Unfortunately, I could only run webgl from the project on ie 11, but not on chrome or firefox on my machine. 
 
 
 ## 11/13/2015
