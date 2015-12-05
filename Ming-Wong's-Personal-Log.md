@@ -1,3 +1,57 @@
+##12/04/2015
+Sagar, Alexa, Chris, and I met again to try to fix the Azure issue. Alexa tried to follow a Microsoft guy's directions while Sagar and I tried different methods on the web to get the database to work on Azure. We got a lot of false hope during the process, so everyone was quite stressed out. Fortunately, Alexa was able to manage to find a way after four unbearable hours. 
+
+During nighttime, when I pulled from master, the local host of database was broken. This was probably due to Sagar and my manipulation of the files to test different ways during the day. I also found out that the background designs of the website disappeared on local host. I fix those issues. 
+
+##12/02/2015
+I generate a product description page for every item. I also add the url link to each item on my product list page so that it will go its corresponding description page. 
+
+During the team meeting, Alexa was having problem deploying the app on the AZURE. I also show Alexa where my database file was since she was not able to view it under VS. I told her that she had to "show all files" in order to see content under the App data folder. Alexa and I was trying to resolve the AZURE issue while Sagar was trying to solve the webgl loader problem. 
+
+##11/26/2015 
+I had to change the layout of my product list page in order to add the the images. I also keep testing the webgl code. Unfortunately, I still keep getting a black screen. 
+
+During the team meeting, no one was able to load my database on local host and keep getting an error message about sql server. It turn out that my sql server version was 2012, so I told everyone to download mysql server express 2012 to see whether it will work or not. Luckily, that process wasn't too difficult and all group members were able to see the database I have created. 
+
+##11/20/2015
+I managed to fit the zverse logo onto the header. The CSS styling would not work on default, so I had to test the pixel dimensions for the logo to fit correctly. 
+
+First, I spent one day thinking about the design for the ZVerse database. Initially, there seemed to be a problem generating the database on local host. After some research, I found out I need to fix something in the web.config file. With that issue resolved, I created the first product database with sample data for our project. I also created the first version of the product list page. 
+
+Some obstacles to overcome: 
+When I tried to pull from Sagar branch with the webgl code, it broke my master branch. Since Sagar webgl was contained within one default.aspx page, I decided to overwrite his changes by merging my branch into master. Eventually, after Alexa and Sagar fix the webgl code, I pulled it back from master and everything work out fine. Unfortunately, I could only run webgl from the project on ie 11, but not on chrome or firefox on my machine. 
+
+
+## 11/13/2015
+I research and find out that the current asp.net 5 project file we have in our repository is still in beta phase and have minimal documentation. From stack overflow, other users clearly stated that asp.net 5 should not be used for production. http://stackoverflow.com/questions/31560538/is-asp-net-5-vnext-ready-to-use
+
+Both Alexa and I seems to have runtime error running asp.net 5, so I decide to implement using asp.net 4.5.2 framework. I found no problem when I switch over to version 4.5.2. Daniel and I met together to replace the new 5.0 solution project file on github with 4.5.2. 
+
+## 11/11/2015
+Keep getting a runtime error when I run asp.net project. I attend the team meeting to fix github issues in merging between local and remote repository branches. 
+
+## 11/4/2015
+We try to email the client to set up a meeting. I made suggestions for the email. I beging installing Visaul Studio and asp.net on my desktop. 
+
+##10/27/2015
+I have cloned the github repository into my local machine. I also push and commit change into the local branch and the master branch. 
+
+##10/20/2015
+Look over some asp.net tutorials.  
+Run helloWord program. 
+
+## 10/13/2015
+Meeting to review the requirement list. We email the client. I contribute in making the requirement list and adding changes to the email for the client. 
+
+##10/7/2015
+Go over some WebGL tutorials. 
+
+##10/1/2015
+Exams time, did not accomplish much that week. 
+
+## 9/25/2015
+I researched the languages we need to use for our project. I also learned to use the balsamiq software. I made the detailed design in Milestone #6 for the team.  
+
 ## 9/17/2015
 **Team Meeting**   
 I reminded the team about the due dates about the rough designs. I discussed with the team about certain aspects about the designs. 

@@ -1,3 +1,42 @@
+**Week of November, 30 2015:**
+
+Worked on the obj loader. Able to load the obj file but still dealing issues with loading through Visual Studio. Able to manipulate the window size. Met with the team and worked on the getting the project published to Azure. 
+
+**Week of November, 22 2015:**
+
+I was able to get the code which allowed the OBJ and MTL file to load on to the website. I am continuing to work on the code to make it more aesthetically pleasing as well as to fix all the issues with the Visual Studio Browser Emulator. 
+
+**Week of November, 15 2015:**
+
+Worked on the code to parse OBJ file. This would allow us to display the model on the website which is majority of the work. 
+
+**Week of November, 09 2015:**
+
+Met with the client to talk about the project and give current update. Able to get all the answers from the client along with all the necessary files and documents to start focusing on coding part of the project. Met with the team, figured out the errors associated with the master branch. The master is working now. Started working on how to parse the obj file. 
+
+**Week of November, 01 2015:**
+
+I met with the team. Started working on Git hub functionality. Meeting with the Client next Monday to receive important project paperwork and discuss project status. 
+
+**Week of October, 25 2015:**
+
+I continue to work with Visual Studios as well as Blender, getting used to the application. I also met with the team to discuss the milestone due for the next week. 
+
+**Week of October, 18 2015:**
+
+I watched the design patterns lecture. Installed Visual Studios IDE and Worked on the Hello World program. 
+
+**Week of October, 4 2015:**
+
+Due to Flood events was not able to complete much but continued to work on blender and ASP.NET. I watched the development methodologies to lecture. Met with the team and assisted with completing the requirements list. Also emailed the client updating them about the progress as well as requesting several essential documents. 
+
+**Week of September, 27 2015:**
+
+I continue to learn more about ASP.NET and also learning more about Blender. 
+
+**Week of September, 21 2015:**
+I researched ASP.NET and also Installed the ASP.NET IDE on my computer. 
+
 **Week of September, 14 2015:**
 
 Researched various languages that will be primarily used on this project. 

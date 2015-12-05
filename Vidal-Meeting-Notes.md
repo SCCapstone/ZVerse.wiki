@@ -1,3 +1,64 @@
+### Nov 18
+
+Demo: pulls products from database, shows a static page with a rotating cube.
+
+Deployment works, not demoed.
+
+Basics of final demo are there. It would be good to show products page, then user clicks on a product, then product page shows details and a rotating brick.
+
+Update architecture document: to include URLs and database schema.
+
+Recommend: during break I recommend you go back and read a book/do tutorials on .NET MVC development to reinforce what you have learned and better understand how to organize your project code for next semester.
+
+### Nov 4
+
+Sagar did not attend.
+
+Need to remove .vs from git.
+git rm -r .vs
+git add -A .
+git commit -m "getting rid of .vs"
+add a .gitignore [file](https://github.com/github/gitignore/blob/master/VisualStudio.gitignore)
+git push
+
+Current code puts up hello world.
+
+[vs online](https://www.visualstudio.com/)
+
+Client has not released 3D model. If you can't get the model, just find out what format the model is in and use some other model using the same format.
+
+Team is running behind.
+
+For next meeting:
+
+* Demo: have database working (show list), integrate 3D library.
+
+### Oct 21
+
+Sagar did not attend.
+
+Client likes to use OBJ format. 
+
+[OBJ viewer](http://masc.cs.gmu.edu/wiki/GViewer)
+
+**check out Bridgette's recommendations in your Slack channel**
+
+Options:
+
+1. Using obj viewer above, and add letter to .obj file at runtime. For this we will need a library that can parse obj file and modify it programmatically (ASP, C#).
+2. Get 2D view of brick, then use HTML to put letter on top.
+3. [three.js](http://threejs.org/docs/#Reference/Core/Object3D) might be able to read OBJ files? If so, we can read the object into memory and then add letters to the model in memory. You will then display it. 
+
+For December demo:
+
+1. Deployed ASP.NET app, on the Internet. (azure)
+2. Should list products
+3. Show a 3D model: use 3rd party viewer
+
+For next meeting:
+
+* Source control milestone: everyone push/pull/commit/run from github
+
 ### Sep 23
 
 Brick file?

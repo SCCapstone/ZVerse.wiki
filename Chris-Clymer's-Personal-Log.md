@@ -1,3 +1,52 @@
+## 12/4/2015
+
+Met with the group. Getting the database to work on our Azure web page had many roadblocks but they finally got it working. Now I just need to make the powerpoint for our demo.
+
+
+## 12/1/2015
+
+I started working on our future page layout with everything under one tab as shown in our advanced design. Continuing to pull Sagar's branch to get the latest updates on the obj file loader and help him figure out the issues.
+
+
+## 11/29/2015
+
+I pulled from Sagar's branch and was able to view the brick when opening the file seperately. However it still appears only black and does not work when we run it on our web page in visual studio. I researched this and tried different variations of our code for a while but could not make any notable changes to the brick appearing in it's real color or viewing through VS.
+
+
+## 11/19/2015
+
+Learned how to create a database for our recommended items list and began to add items to it. However, Ming pushed to master shortly after and had the database code written and looking good on our web page.
+
+
+## 11/13/2015
+
+I met with Daniel to make sure I could pull the updated files from github and run the older version in visual studio (4.5.2). I am working on creating a database in ASP.NET for our demo.
+
+
+## 11/9/2015
+
+Met with the client to discuss the project and what our next steps should be. They gave us the necessary files and told us what their main focus was (the 3d brick model).
+
+Still getting familiar with github
+
+
+## 10/26/2015
+
+I'm continuing to learn about ASP.NET. I watched the Git and GitHub video for the next milestone.
+The group is still waiting to hear back from our client.
+
+
+## 10/19/2015
+
+I watched the Design Patterns lecture and created a ASP.NET Hello World 
+
+
+## 10/12/2015
+
+I have been researching and watching videos on ASP.net and installed Blender.
+I also watched the Development Methodologies Lecture.
+
+
 ## 9/21/2015
 
 ### Milestone 5

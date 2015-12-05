@@ -1,3 +1,33 @@
+##12/6/2015
+Continued correspondence with Microsoft about database issue, emailed another team who is doing the same thing. Added website and description to github. Changed the gitignore file. Successfully migrated our sql server database to the azure cloud in order to get the azure launch to work. I published our website to azure with a working database, website is successfully up and running. I resized the brick display window to fit text. I included text and a link in the brick display page. I edited the log in page to remove some extra stuff. I will fill out the peer reviews, my last task for the semester.
+
+##11/29/2015
+Launched the web app on azure. Emailed microsoft with a question about integrating our database with the launched site.
+
+##11/22/2015
+My computer crashed for a while, but that allowed me to factory reset it and could finally download the Azure SDK. Paused on setting up Azure, however, because it was not needed in the demo for Wednesday. Went through countless tutorials searching for obj file renderings - I finally got the first cube rendering set up for the demo using three.js and webgl. I had created my Azure account with a different email than my github email, Vidal opened an issue for me to fix my email and I did and closed it. I changed all of the html in the pages of our default web app to be updated with information relevant to ZVerse and included accurate links to the real ZVerse web page.
+
+##11/15/2015
+Worked on getting rid of a runtime error, messaged another team doing visual studio for guidance. Went to see Vidal for an hour to try to get general help on the project. Looked up 3D libraries and integration techniques. In addition to the team meeting, I met with Daniel on Friday to work out some kinks in my git and tried to help Sagar figure out why the 3d rendering isn't showing up. I got him to send me the code and the file so I can try again. I have been designated with setting up Azure so we will have a deployed web app. I have created an Azure account and am attempting to download the SDK - having issues. I created and committed a ReadMe file.
+
+##11/8/2015
+Had to email the clients a few more times, settled on a meeting this Monday. More issues with the remote connection and accessing Visual Studio, had more communication with Ryan Austin in an attempt to get the remote to work, worked together to figure out how to get it to stop crashing. Picked up a Windows laptop in an attempt to be able to access Visual Studio from home. Tried Visual Studio online, appears to be a place where you can store your work but must still open in Visual Studio.
+
+##11/1/2015
+Emailed the clients again to set up a meeting, since they never responded. Scheduled a meeting for Friday to get the required files we need to begin the project. Got a remote connection set up to be able to access Visual Studio. Met with the team, started a personal git branch, sent a pull request and merged my branch, got Git Desktop working. 
+
+##10/25/2015  
+Still trying to work with Dr. Vidal and Ryan Austin to get my Visual Studio working properly, Windows environment is properly installed with some settings altered at Dr Vidal's suggestion. Emailed the clients and asked for a meeting this week, waiting to hear back from them.
+
+##10/18/2015
+I represented USC at the Grace Hopper conference and wasn't able to attend the team meeting. I went through the design pattern lecture and looked over the design patterns wikipedia page linked in the lecture.
+
+##10/11/2015
+I started the functional requirements document for the team.
+
+##10/4/2015
+I had an exam in every class, didn't get much else done. Helped the group decide to use blender and made sure I had it installed. I communicated with Ryan Austin and requested account access to the site for Windows download.
+
 ##9/27/2015
 I started researching WebGL.
 
@@ -8,7 +38,8 @@ I watched the design principles lecture, I will suggest to the team we revisit t
 ###Meeting with client
 I watched the three lectures for the week, attended the client meeting, contributed to the discussion of picking a project from the client's list, and made Persona #2 for Milestone 4. 
 
-## 9/6/2015
+##9/6/2015
 ###First team meeting
-Met up with the group. Picked roles, group meeting time, discussed the project, and did general set up tasks. I am editor/note taker so I took notes during the meeting, typed up a document including to dos for the week and general information for the semester (contact info, etc) and emailed it to the group.   
-Dates are the 'week-ending' date
+Met up with the group. Picked roles, group meeting time, discussed the project, and did general set up tasks. I am editor/note taker so I took notes during the meeting, typed up a document including to dos for the week and general information for the semester (contact info, etc) and emailed it to the group.     
+###dates are the 'week-ending' date!
+(9/6/2015 includes what I did from 8/30-9/6)

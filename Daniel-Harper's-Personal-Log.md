@@ -1,3 +1,59 @@
+# 12/05/2015
+###Github Data Update (12/05/2015)
+* Personal Deliverables: Edited/updated the [Architecture Wiki](https://github.com/SCCapstone/ZVerse/wiki/Architecture), [Design Wiki](https://github.com/SCCapstone/ZVerse/wiki/Design), and the [Requirements Wiki](https://github.com/SCCapstone/ZVerse/wiki/Requirements) to better reflect the expectations for the wiki and address some concerns pressed by professor Vidal
+
+###Team Meeting (12/1/2015)
+* Alexa, Ming, and Sagar focused on getting the database working for the deployed web app
+* Chris and I began working on outlining/designing the framework of what will eventually be the final webpage holding everyone's work on one page.
+* Personal Deliverables: none
+
+# 11/21/2015
+###Team Meeting (11/17/2015)
+* The team prepared for meeting with Vidal by merging everyone's work from last week
+* Personal Deliverables: none this week
+
+# 11/14/2015
+###4.5.2 Update (11/12/2015)
+* Ming and I uploaded a new project file of this older version due to the 5.0 still being in beta phase, minimal documentation, and Ming's computer being un-able to build the 5.0 version. Both the master and my local branches work on my testing. The older version appears to be more stable than the 5.0 version (builds more consistently)
+
+###Team Meeting (11/10/2015)
+* Chris was absent due to illness
+* Sagar and I stayed a bit late and fixed the master branch so that it would build properly
+
+# 11/07/2015
+###gitignore file, .vs folder (11/06/2015)
+* Created and implemented gitignore file, removed .vs folder from personal and master branch
+* Personal branch builds, but master fails to build. Personal branch fails to build if master branch is attempted. Hoping feedback on other team members' builds will help solve issue.
+
+# 10/31/2015
+###Team Meeting (10/27/2015)
+* Created initial commit, push, and pull to begin Github repository
+
+# 10/24/2015
+###Milestone Eight Post (10/19/2015)
+* Posted draft at request of team due to no changes at this time and to meet the deadline
+
+###Milestone Eight Draft (10/18/2015)
+* Started the draft for the milestone #8 and emailed the sharing link to the rest of the team for input
+
+# 10/17/2015
+###Team Meeting (10/10/2015) - Milestone Seven
+* The team reviewed the requirements list started by Alexa (absent for women's conference). We decided to take her list and make it more detailed. We also emailed the client after not receiving a reply to our previous email. The email this time was updated with more current questions.
+* Deliverables Contributions this week: Most of new requirements page (milestone #7), led team meeting, photo-shopped our project design page into a single image to give to client for review. 
+
+# 10/10/2015
+###Flood Week
+* Created HelloWorld html page using Visual Studio 2015 in conjunction with ASP.net. Have been unable to get it to render through the software.
+* Deliverable Contributions this week: none
+
+# 10/3/2015
+Have begun watching ASP.net videos to study ASP usage
+
+Deliverable contributions this week: none
+# 9/26/2015
+Have installed ASP.net
+
+Deliverable contributions this week: none
 # 9/19/2015
 ###Milestone Five Deliverables
 Completed Rough Design #1
