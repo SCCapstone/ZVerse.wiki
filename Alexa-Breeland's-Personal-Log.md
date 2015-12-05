@@ -1,5 +1,5 @@
 ##12/6/2015
-Continued correspondence with Microsoft about database issue. Added website and description to github. Changed the gitignore file. Successfully migrated our sql server database to the azure cloud in order to get the azure launch to work. I published our website to azure with a working database, website is successfully up and running. I resized the brick display window to fit text. I included text and a link in the brick display page. I edited the log in page to remove some extra stuff. I will fill out the peer reviews, my last task for the semester.
+Continued correspondence with Microsoft about database issue, emailed another team who is doing the same thing. Added website and description to github. Changed the gitignore file. Successfully migrated our sql server database to the azure cloud in order to get the azure launch to work. I published our website to azure with a working database, website is successfully up and running. I resized the brick display window to fit text. I included text and a link in the brick display page. I edited the log in page to remove some extra stuff. I will fill out the peer reviews, my last task for the semester.
 
 ##11/29/2015
 Launched the web app on azure. Emailed microsoft with a question about integrating our database with the launched site.
