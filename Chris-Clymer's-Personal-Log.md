@@ -1,3 +1,23 @@
+## 12/4/2015
+
+Met with the group. Getting the database to work on our Azure web page had many roadblocks but they finally got it working. Now I just need to make the powerpoint for our demo.
+
+
+## 12/1/2015
+
+I started working on our future page layout with everything under one tab as shown in our advanced design. Continuing to pull Sagar's branch to get the latest updates on the obj file loader and help him figure out the issues.
+
+
+## 11/29/2015
+
+I pulled from Sagar's branch and was able to view the brick when opening the file seperately. However it still appears only black and does not work when we run it on our web page in visual studio. I researched this and tried different variations of our code for a while but could not make any notable changes to the brick appearing in it's real color or viewing through VS.
+
+
+## 11/19/2015
+
+Learned how to create a database for our recommended items list and began to add items to it. However, Ming pushed to master shortly after and had the database code written and looking good on our web page.
+
+
 ## 11/13/2015
 
 I met with Daniel to make sure I could pull the updated files from github and run the older version in visual studio (4.5.2). I am working on creating a database in ASP.NET for our demo.
