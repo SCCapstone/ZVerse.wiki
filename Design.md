@@ -13,5 +13,5 @@ A text-rendering feature is implemented on the 3-D brick in the window console. 
 
 ### Professor's Concerns
 * Aspect Ratio: If we find time to polish the final product we will implement a 16:9 aspect ratio (most common computer aspect ratio)
-* Checkout Screen: Our client explicitly told us not to work with creating or implementing a checkout screen. We may try to implement some basic "dummy controls" to give the page an aspect of being more complete, but no checkout screen.
+* Checkout Screen: Our client explicitly told us to not worry about creating or implementing a checkout screen. We may try to implement some basic "dummy controls" to give the page an aspect of being more complete, but checkout screen will be future work. 
 
