@@ -1,4 +1,4 @@
-**Week of November, 22 2015:**
+**Week of November, 30 2015:**
 
 Worked on the obj loader. Able to load the obj file but still dealing issues with loading through Visual Studio. Able to manipulate the window size. Met with the team and worked on the getting the project published to Azure. 
 
