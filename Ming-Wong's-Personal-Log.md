@@ -1,7 +1,7 @@
 ##12/04/2015
 Sagar, Alexa, Chris, and I met again to try to fix the Azure issue. Alexa tried to follow a Microsoft guy's directions while Sagar and I tried different methods on the web to get the database to work on Azure. We got a lot of false hope during the process, so everyone was quite stressed out. Fortunately, Alexa was able to manage to find a way after four unbearable hours. 
 
-During nighttime, when I pulled from master, the local host of database was broken. This was probably due to Sagar and my manipulation of the files to test different ways during the day. I fix that issue. 
+During nighttime, when I pulled from master, the local host of database was broken. This was probably due to Sagar and my manipulation of the files to test different ways during the day. I also found out that the background designs of the website disappeared on local host. I fix those issues. 
 
 ##12/02/2015
 I generate a product description page for every item. I also add the url link to each item on my product list page so that it will go its corresponding description page. 
@@ -37,7 +37,7 @@ We try to email the client to set up a meeting. I made suggestions for the email
 I have cloned the github repository into my local machine. I also push and commit change into the local branch and the master branch. 
 
 ##10/20/2015
-Install Asp.net 
+Look over some asp.net tutorials.  
 Run helloWord program. 
 
 ## 10/13/2015
