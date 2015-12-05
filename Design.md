@@ -18,5 +18,5 @@ Once the user clicks on the checkout button from the brick replica product butto
 
 ### Professor's Concerns
 * Aspect Ratio: If we find time to polish the final product we will implement a 16:9 aspect ratio (most common computer aspect ratio)
-* Checkout Screen: Although our client have not explicitly told us to create checkout screen, we will try to implement a basic checkout screen give to our website an aspect of being more complete in the future. 
+* Checkout Screen: Although our client have not explicitly told us to create checkout screen, we will try to implement a basic checkout screen to give our website an aspect of being more complete in the future. 
 
