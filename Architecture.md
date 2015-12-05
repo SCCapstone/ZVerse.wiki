@@ -3,7 +3,6 @@
 * [zverse.azurewebsites.net/BrickDisplay](http://zverse.azurewebsites.net/BrickDisplay) - Proof of concept 3D window and database entry
 * [zverse.azurewebsites.net/Contact](http://zverse.azurewebsites.net/Contact) - Contact information for our client
 * [zverse.azurewebsites.net/ProductList](http://zverse.azurewebsites.net/ProductList) - Full page interface with our products database
-* [zverse.azurewebsites.net/](http://zverse.azurewebsites.net/) (index.html) - 3D window for final brick model (Only works in Firefox due to plugin and setting differences between browsers
 
 ###Database Schema
 ####Categories
