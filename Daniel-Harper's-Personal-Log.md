@@ -1,4 +1,10 @@
-# 11/21/2014
+# 12/04/2015
+###Team Meeting (12/1/2015)
+* Alexa, Ming, and Sagar focused on getting the database working for the deployed web app
+* Chris and I began working on outlining/designing the framework of what will eventually be the final webpage holding everyone's work on one page.
+* Personal Deliverables: none
+
+# 11/21/2015
 ###Team Meeting (11/17/2015)
 * The team prepared for meeting with Vidal by merging everyone's work from last week
 * Personal Deliverables: none this week
