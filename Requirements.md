@@ -2,29 +2,29 @@ Detailed Design:
     
 https://github.com/SCCapstone/ZVerse/wiki/Design
 
-Requirements for a 3D brick model with real time edits:  
+#Expectations and Features timelines
+##(Expecting to work on both lists in parallel, not just one list item at a time)
+###Client Expectations
+####(outline and order of expectations our client is expecting, in order of intended implementation)
+* 3D window as a proof of concept
+* 3D window for the brick .obj file
+* Modify preview window with added letter models
+* Text boxes to control the letter models in the 3D window
+* Modify brick model itself by insetting the letter models into the brick .obj file
+* Drop-down control for loading a school's brick and font models to be used (optional, and if time permitting)
 
-- Client Interactions
-    - Receive brick model
-    - Receive 3D character models' specifications
-    - Receive CSS file from client
-    - Request a copy of Index.html from client
-    - Forward our design to ZVerse for confirmation (somethings need to be confirmed)
-- Design webpage application/workflow
-    - HTML
-        - Header from Index.html
-        - Form options
-        - Window/Widget for WebGL 
-    - CSS 
-        - Implement the file from the client
-        - Edit client's file on a needed basis (minimize changes)
-    - JavaScript
-        - Implement workflow
-        - Synchronize text-boxes and WebGL window
-    - WebGL
-        - Implement viewing window for WebGL
-        - Implement addition of character models
-    - Blender
-        - Create 3D character models
-        - Dependent on font of choice of client
-  
+###Additional Features
+####(added by professor for additional classwork, in order of intended implementation)
+* Basic products database
+* Full page interface for the database
+* Single item interface for the database
+* Full site deployment
+* 3D preview of product on single page (all models needed from client, may implement using base brick and they can add/change the models to their liking)
+
+#Expected appearance of the final product
+
+###Default appearance
+![](http://i.imgur.com/KHCqwLW.png)
+
+###While being used appearance
+![](http://i.imgur.com/biQb8b4.png)
