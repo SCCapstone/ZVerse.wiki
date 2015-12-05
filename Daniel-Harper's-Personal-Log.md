@@ -1,4 +1,7 @@
-# 12/04/2015
+# 12/05/2015
+###Github Data Update (12/05/2015)
+* Personal Deliverables: Edited/updated the [Architecture Wiki](https://github.com/SCCapstone/ZVerse/wiki/Architecture), [Design Wiki](https://github.com/SCCapstone/ZVerse/wiki/Design), and the [Requirements Wiki](https://github.com/SCCapstone/ZVerse/wiki/Requirements) to better reflect the expectations for the wiki and address some concerns pressed by professor Vidal
+
 ###Team Meeting (12/1/2015)
 * Alexa, Ming, and Sagar focused on getting the database working for the deployed web app
 * Chris and I began working on outlining/designing the framework of what will eventually be the final webpage holding everyone's work on one page.
