@@ -12,7 +12,7 @@ When the user wants to order a brick replica, this is the default screen the use
 A text-rendering feature is implemented on the 3-D brick in the window console. When the user types something into the text box, the window will display the same text on the brick in real time. There is also a way to move the brick inside the window. If the user is done typing, the user can click on the checkout button that leads to the ZVerse order page. 
 
 ###Checkout Screen
- ![](Images/ScreenWithTyping.png)
+ ![](Images/CheckoutScreen.png)
 
 Once the user clicks on the checkout button from the brick replica product button, they will encounter a checkout screen. This checkout screen will contains all the items the customer placed on the cart, as well as the total order of the item. It will also contain the remove item from cart functionality. 
 
