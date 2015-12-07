@@ -1,3 +1,5 @@
+## 12/6/2015
+
 ## 12/4/2015
 
 Met with the group. Getting the database to work on our Azure web page had many roadblocks but they finally got it working. Now I just need to make the powerpoint for our demo.
