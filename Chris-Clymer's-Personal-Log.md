@@ -1,4 +1,7 @@
-## 12/6/2015
+## 12/7/2015
+
+I made our group's presentation slides for demo this weekend and sent them to the group.
+
 
 ## 12/4/2015
 
