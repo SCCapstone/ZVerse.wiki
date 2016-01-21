@@ -1,3 +1,13 @@
+# 1/23/2016
+### First team meeting of the semester (1/19/2016)
+* I proposed our a [plan](https://github.com/SCCapstone/ZVerse/wiki/CSCE-492---Spring-2016-Phases-of-Developement) for the semester development. The team agreed/liked the plan. We are going to start with it this semester, but there is probably going to be changes to it later.
+* Personal Deliveries: Phases Plan, some more development on the JavaScript
+
+# 1/16/2016 First Week
+###Start on JavaScript (1/13/2015)
+* Through GroupMe chat, the team discussed and concluded the meeting times that were good for everyone (both team meetings and professor meetings)
+* Personal Deliveries: Over break, began working on the JavaScript that is going to backbone the project (limited work)
+
 # 12/05/2015
 ###Github Data Update (12/05/2015)
 * Personal Deliverables: Edited/updated the [Architecture Wiki](https://github.com/SCCapstone/ZVerse/wiki/Architecture), [Design Wiki](https://github.com/SCCapstone/ZVerse/wiki/Design), and the [Requirements Wiki](https://github.com/SCCapstone/ZVerse/wiki/Requirements) to better reflect the expectations for the wiki and address some concerns pressed by professor Vidal
