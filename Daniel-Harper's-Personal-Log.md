@@ -1,6 +1,6 @@
 # 1/23/2016
 ### First team meeting of the semester (1/19/2016)
-* I proposed our a [plan](https://github.com/SCCapstone/ZVerse/wiki/CSCE-492---Spring-2016-Phases-of-Developement) for the semester development. The team agreed/liked the plan. We are going to start with it this semester, but there is probably going to be changes to it later.
+* I proposed a [plan](https://github.com/SCCapstone/ZVerse/wiki/CSCE-492---Spring-2016-Phases-of-Developement) for the semester development. The team agreed/liked the plan. We are going to start with it this semester, but there is probably going to be changes to it later.
 * Personal Deliveries: Phases Plan, some more development on the JavaScript
 
 # 1/16/2016 First Week
