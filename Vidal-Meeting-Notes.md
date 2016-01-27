@@ -5,6 +5,7 @@ For next meeting:
 
 * Have at least one test in repo: research testing frameworks
 * Add feature Issues and associate with Beta milestone. We will discuss next time.
+* Consult Bridgette (TA) about automatically adding text to brick.
 
 ### Nov 18
 
