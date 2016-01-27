@@ -1,3 +1,11 @@
+### Jan 27
+
+
+For next meeting:
+
+* Have at least one test in repo: research testing frameworks
+* Add feature Issues and associate with Beta milestone. We will discuss next time.
+
 ### Nov 18
 
 Demo: pulls products from database, shows a static page with a rotating cube.
