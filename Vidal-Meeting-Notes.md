@@ -2,6 +2,8 @@
 
 For this class, we might focus on showing multiple types of bricks (etc) while letting user enter text on it. In this class we are not concerned with getting the text to "look just right" on the brick.
 
+Also, we want a stand-alone website.
+
 For next meeting:
 
 * Have at least one test in repo: research testing frameworks
