@@ -1,4 +1,5 @@
 ##1/31/2016
+Got text to overlay on a jpeg version of a brick, practice for when we try the real thing.
 
 ##1/24/2016
 Began to look into overlaying text on an image, read through the testing milestone.
