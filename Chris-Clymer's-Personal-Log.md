@@ -1,3 +1,11 @@
+## 1/26/2016
+
+I created a new tab for our web page on a local repo that clearly shows the sections that our final product will be divided into when we consolidate all pieces into one web page. I created a new .aspx file and modified Site.css, but will not add these changes to my branch or push them until I figure out how to include pieces of our project into each div tag.
+
+## Start of new semester ^
+
+
+
 ## 12/7/2015
 
 I made our group's presentation slides for demo this weekend and sent them to the group.
