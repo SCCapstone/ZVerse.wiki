@@ -1,8 +1,8 @@
 ##2/7/2016
-Set up the automated behavioral testing for the deployed website. Runs daily.
+Set up the automated behavioral testing for the deployed website for this week's Milestone. Runs daily.
 
 ##1/31/2016
-Got text to overlay on a jpeg version of a brick, practice for when we try the real thing.
+Got text to overlay on an image of a brick, practice for when we try the real thing. Continued correspondence with Microsoft over issues loading the brick.
 
 ##1/24/2016
 Began to look into overlaying text on an image, read through the testing milestone.
