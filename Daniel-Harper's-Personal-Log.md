@@ -1,3 +1,12 @@
+# 2/6/2016
+### Personal Development (2/1/2016)
+* Made good progress in the JavaScript development in the proof of concept page
+* Personal Deliverables: Increased progress on the JavaScript
+
+# 1/30/2016
+### First meeting with Prof. Vidal (1/27/2016)
+* Professor Vidal has re-purposed the team's focus from meeting the goals set by the client to completing the app as a whole
+* Personal Deliverables: none
 # 1/23/2016
 ### First team meeting of the semester (1/19/2016)
 * I proposed a [plan](https://github.com/SCCapstone/ZVerse/wiki/CSCE-492---Spring-2016-Phases-of-Developement) for the semester development. The team agreed/liked the plan. We are going to start with it this semester, but there is probably going to be changes to it later.
