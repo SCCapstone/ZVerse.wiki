@@ -7,3 +7,10 @@ If you have questions, ask - Alexa
 
 ![](http://i.imgur.com/7A97uYY.png)
 ^evidence that these tests exist
+
+I have created a Unit Test Project that live within the ZVerseBrickProject solution. 
+In the project, there are many methods that involve the items in the database. I have written several tests of these methods and integrate these tests into Visual Studio. To run the tests, you click on Tests on the navigation bar of Visual Studio and then Run all Tests. In this way, all the test in method is automated and can be tested all at once. 
+If you have questions, ask -Ming
+
+![](Images/unittest.jpg)
+^evidence that these tests exist
