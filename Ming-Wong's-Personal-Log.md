@@ -1,9 +1,17 @@
-##01/31/2016
-I research on unit testing. 
+##02/03/2016
+I attended the team meeting yesterday. I was still unable to see the brick loading on my desktop. I only had a blue webgl screen, but it seemed to be working on Sagar's laptop. 
 
-##01/24/2016
+I wrote some code to perform unit testing for the methods involving the items in the database. Initially, the unit testing project fail to integrate with the main project code. The only way that solve my problem was by wiping everything in my local github directory and re-clone it from the master. Then the integration works out fine. 
+
+##01/27/2016
+I research on unit testing, especially for our database. 
+
+##01/20/2016
 We met the first time as a group on 1/19/2016 in this semester.
 I discuss with the my team about our goals and our progress in completing the project. I also agree with Daniel Harper's plan for the semester development. 
+
+##01/13/2016
+Over the winter break, I did not work much on the project. I research ways for covering obj layer with text. 
 
 ##12/04/2015
 Sagar, Alexa, Chris, and I met again to try to fix the Azure issue. Alexa tried to follow a Microsoft guy's directions while Sagar and I tried different methods on the web to get the database to work on Azure. We got a lot of false hope during the process, so everyone was quite stressed out. Fortunately, Alexa was able to manage to find a way after four unbearable hours. 
