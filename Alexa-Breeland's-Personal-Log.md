@@ -1,11 +1,14 @@
+##2/14/2016
+Created a 3D rectangle, with a brick image mapped on top of this, set up general rotation etc. Told the team we should probably end up using this as the text overlay brick in the final project b/c of the simplicity of this vs the obj file. Did a lot of research on mapping and textures and overlaying text, discovered that the threex library for dynamic textures is what we need to do. Began testing with this, need to get it fully implemented. 
+
 ##2/7/2016
-Set up the automated behavioral testing for the deployed website for this week's Milestone. Runs daily.
+Set up the automated behavioral testing for the deployed website for this week's Milestone. Runs daily. Figured out how to map an image to a 3D object, need to implement.
 
 ##1/31/2016
-Got text to overlay on an image of a brick, practice for when we try the real thing. Continued correspondence with Microsoft over issues loading the brick.
+Got text to overlay on a simple image of a brick using transparency boxes, practice for when we try the real thing. Might be able to link the obj file as the background of a transparency box, but not sure this will work. Continued correspondence with Microsoft over issues loading the brick.
 
 ##1/24/2016
-Began to look into overlaying text on an image, read through the testing milestone.
+Researched overlaying text on an image, read through the testing milestone.
 
 ##last semester
 
