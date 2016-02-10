@@ -1,3 +1,11 @@
+### Feb 10
+
+Have a unit test. Are using [ghostinspector](https://ghostinspector.com/) for behavioral testing.
+
+Can show a 3D brick, custom made. Will be using custom models.
+
+For final, show client's obj model alongside your own model of brick.
+
 ### Jan 27
 
 For this class, the app should probably focus on showing multiple types of bricks (etc) while letting user enter text on it. In this class we are not concerned with getting the text to "look just right" on the brick.
