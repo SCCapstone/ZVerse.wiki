@@ -1,4 +1,13 @@
-# 2/6/2016
+# 2/13/2016
+### Post Meeting With Professor (2/10/2016)
+* Due to radical restructuring by professor, my final goal for the JavaScript is now useless. Awaiting implementation of viewing window to apply JavaScript
+* Personal Deliverables: None for this post
+
+### Personal Development (2/9/2016)
+* Successfully completed saving and referencing a string utilizing JavaScript events
+* Personal Deliverables: Increased progress on the JavaScript
+
+# 2/6/2016 
 ### Personal Development (2/1/2016)
 * Made good progress in the JavaScript development in the proof of concept page
 * Personal Deliverables: Increased progress on the JavaScript
