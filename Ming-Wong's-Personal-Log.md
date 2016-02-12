@@ -1,3 +1,6 @@
+##2/10/2016
+I make sure the unit testing is running on other people's laptops. I began making the upload form for the admin to upload 3d models. 
+
 ##02/03/2016
 I attended the team meeting yesterday. I was still unable to see the brick loading on my desktop. I only had a blue webgl screen, but it seemed to be working on Sagar's laptop. 
 
