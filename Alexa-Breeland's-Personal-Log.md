@@ -1,5 +1,5 @@
 ##2/21/2016
-Originally decided to attempt a simple 2d canvas layer with text over our brick, works but isnt mapped so isnt ideal. Ended up using threex dynamic texture to map text over an image of a brick which is mapped to a rectangle to look like a brick. After getting one line working, I implemented the three lines of text we need.
+Originally decided to attempt a simple 2d canvas layer with text over our brick, got it working fine but since it isnt mapped its not really ideal, essentially deleted this progress. Ended up using threex dynamic texture to map text over an image of a brick which is mapped to a rectangle to look like a brick. After getting one line working, I implemented the three lines of text we need.
 
 ##2/14/2016
 Created a 3D rectangle, with a brick image mapped on top of this, set up general rotation etc. Told the team we should probably end up using this as the text overlay brick in the final project b/c of the simplicity of this vs the obj file. Did a lot of research on mapping and textures and overlaying text, discovered that the threex library for dynamic textures is what we need to do. Began testing with this, need to get it fully implemented. 
