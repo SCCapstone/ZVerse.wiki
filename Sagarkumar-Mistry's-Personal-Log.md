@@ -1,3 +1,27 @@
+**Week of February, 15 2016:**
+
+Currently working on the zoom functionality of the model as well as creating additional models which will be displayed on the website. 
+
+**Week of February, 8 2016:**
+
+Added the rotation functionality which allows the model to rotate based on the position of the mouse. Met with Dr. Vidal and discussed additional functionalities that needs to be added to the site before the Beta release. 
+
+**Week of February, 1 2016:**
+
+Able to get the OBJ files to finally load. Also added the container as well as the resize functionality which allows the container to resize based on the size of the window. 
+
+**Week of January, 25 2016:**
+
+Met with Dr. Vidal and discussed essential deadlines. Continuing to work on the OBJ model. 
+
+**Week of January, 18 2016:**
+
+Met with the team and discussed the necessary functions that need to be updated in order for the project to be functional. Continuing to work on the OBJ loader to get the project to load on the active site. 
+
+**Week of January, 11 2016:**
+
+First week back to school. Getting back on track with update on project status and where we stand based on the progress so far. 
+
 **Week of November, 30 2015:**
 
 Worked on the obj loader. Able to load the obj file but still dealing issues with loading through Visual Studio. Able to manipulate the window size. Met with the team and worked on the getting the project published to Azure. 
