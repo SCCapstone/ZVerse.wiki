@@ -1,3 +1,11 @@
+##2/19/2016
+
+I ran into some computer issues. My SQLServer stopped working after no changes were made and will not reinstall properly.
+
+##2/16/2016
+
+Everyone was assigned multiple issues. I have been working on implementing the login page and making an admin login.
+
 ##2/2/2016
 
 The group met as usual to discuss our progress. I am going to continue working on formatting our final page and also look into writing text on an OBJ file. I created a new tab for our brick display for testing purposes.
