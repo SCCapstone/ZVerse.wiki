@@ -1,3 +1,7 @@
+##2/23/2016
+
+I finally solved my issues with SQL Server and fixed the web config file so my branch doesn't crash. I created the admin login and admin-only page. The admin page is blank for now and is only visible when logged in with zverseAdmin@zverse.com.
+
 ##2/19/2016
 
 I ran into some computer issues. My SQLServer stopped working after no changes were made and will not reinstall properly.
