@@ -1,3 +1,13 @@
+# 2/27/2016
+### Initial JavaScipt (2/22/2016)
+* I have successfully integrated base functionality, but there are new issues that have arose. The onchange event trigger for asp is different from normal html in that it doesn't trigger until the user hits enter or clicks out of the text box. Also, any new text will overlap old text. We will need to figure out how to destroy or hide old text in the function creating the new text.
+* Personal Deliverables: Have achieved base functionality for coming demo with the professor
+
+# 2/20/2016
+### Review work space (2/18/2016)
+* Due to other classes, my time frame for working on the project was limited to review what and where I need to code by demo this coming Wednesday
+* Personal Deliverables: None this week
+
 # 2/13/2016
 ### Post Meeting With Professor (2/10/2016)
 * Due to radical restructuring by professor, my final goal for the JavaScript is now useless. Awaiting implementation of viewing window to apply JavaScript
