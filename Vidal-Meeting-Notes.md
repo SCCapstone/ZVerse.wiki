@@ -1,3 +1,14 @@
+### Feb 24
+
+Ming did not attend. Says shopping cart is working.
+
+Can draw text on a 3D brickwall, updates dynamically.
+
+For next meeting:
+
+* Get all the beta issues closed by Spring Break
+* After Spring break you will work on usability and presentation: make the website nice, easy to use, work on mobile.
+
 ### Feb 10
 
 Have a unit test. Are using [ghostinspector](https://ghostinspector.com/) for behavioral testing.
