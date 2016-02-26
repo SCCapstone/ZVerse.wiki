@@ -1,3 +1,7 @@
+##2/23/2016
+I attend the group meeting on Tuesday. I told them that I had finish making the shopping cart database. I still need to implement the gui part. 
+
+
 ##2/18/2016
 Will be out of town the whole week. Don't think I will have internet access much. 
 
