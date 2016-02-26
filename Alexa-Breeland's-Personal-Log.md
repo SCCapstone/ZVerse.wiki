@@ -1,5 +1,5 @@
 ##2/28/2016
-made edits to the brick and text to make them more aesthetically pleasing. Altered the text boxes Daniel created and my code to make it possible to display the text dynamically as you type and to be able to backspace, essentially completing the original project!
+made edits to the brick and text to make them more aesthetically pleasing. Researched and altered the text boxes Daniel created and my code to make it possible to display the text dynamically as you type and to be able to backspace, essentially completing the original project! Also published the website to test its functionality.
 
 ##2/21/2016
 Originally decided to attempt a simple 2d canvas layer with text over our brick, got it working fine but since it isnt mapped its not really ideal, essentially deleted this progress. Ended up using threex dynamic texture to map text over an image of a brick which is mapped to a rectangle to look like a brick. After getting one line working, I implemented the three lines of text we need.
