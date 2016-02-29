@@ -1,12 +1,22 @@
-##2/23/2016
-I attend the group meeting on Tuesday. I told them that I had finish making the shopping cart database. I still need to implement the gui part. 
+##3/2/2016
+One of the big problem in the brickwithtext layout page was that the webgl rendering of the brick keep appearing on the bottom of the page. I had to change the layout on the brick with text page and change the rendering js file in order to make it appear into my designated div tag. That took a lot of trial and error for this to work. Once I was able to get the brick position correctly, I began adding the description and price onto the page. I also add my shopping cart function .
+
+For the shopping cart, I built the shopping cart page that allow user to add and delete item from the cart. It also shows the total price of all the items in the cart. Meanwhile, on the navigation bar, I added the shopping cart tab with a shopping cart icon that also updates with the number of items in the cart.
+
+Lastly, I built the checkout page that empties the shopping cart when the order is completed. 
+
+For the deployment of the website, I first tried to deploy it, the website fail to load. I consulted Alexa for help, and she and I together tried to deploy the website. I later realized that apparently, Chris switched the default connection string last week. And finally, we were able to deploy the website. 
 
 
-##2/18/2016
+##2/24/2016
+I attend the group meeting on Tuesday. I was not able to attend the Vidal meeting because something happened at home. I told them that I have finish making the shopping cart database. I still need to implement the gui part. 
+
+
+##2/17/2016
 Will be out of town the whole week. Don't think I will have internet access much. 
 
 ##2/10/2016
-I make sure the unit testing is running on other people's laptops. I began making the upload form for the admin to upload products on databse. 
+I make sure the unit testing is running on other people's laptops. I began making the upload form for the admin to upload products on database. 
 
 ##02/03/2016
 I attended the team meeting yesterday. I was still unable to see the brick loading on my desktop. I only had a blue webgl screen, but it seemed to be working on Sagar's laptop. 
