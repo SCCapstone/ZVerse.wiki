@@ -1,3 +1,6 @@
+##3/3/2016
+Had issues with database deployment again, reconfigured things, trial and error until exporting our database and publishing the website.
+
 ##2/28/2016
 made edits to the brick and text to make them more aesthetically pleasing. Researched and altered the text boxes Daniel created and my code to make it possible to display the text dynamically as you type and to be able to backspace, essentially completing the original project! Also published the website to test its functionality.
 
