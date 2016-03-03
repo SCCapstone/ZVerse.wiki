@@ -1,3 +1,11 @@
+**Week of February, 28 2016:**
+
+Created additional models for the final beta release along with texts and everything. Met with the team discussed current stand on the project status. 
+
+**Week of February, 22 2016:**
+
+Met with the team and discussed additional requirements that needed to be completed by Beta release. 
+
 **Week of February, 15 2016:**
 
 Currently working on the zoom functionality of the model as well as creating additional models which will be displayed on the website. 
