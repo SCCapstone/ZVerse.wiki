@@ -1,5 +1,5 @@
 ##3/3/2016
-Had issues with database deployment again, reconfigured things, trial and error until exporting our database and publishing the website.
+Had issues with database deployment again, reconfigured things, trial and error until exporting our database and publishing the website. Lots of random things for the beta release, since I had closed all issues assigned to me last week. Edited Sagar's pages with improvements, published website multiple times, fixed sizing issues with tabs, admin page displays list of available models, functional changes to brick page, tried to resize and move obj viewer, updated my code following Chris's in order to publish...
 
 ##2/28/2016
 made edits to the brick and text to make them more aesthetically pleasing. Researched and altered the text boxes Daniel created and my code to make it possible to display the text dynamically as you type and to be able to backspace, essentially completing the original project! Also published the website to test its functionality.
