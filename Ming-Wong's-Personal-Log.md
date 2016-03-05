@@ -1,10 +1,22 @@
-##3/2/2016
-One of the big problem in the brickwithtext layout page was that the webgl rendering of the brick keep appearing on the bottom of the page. I had to change the layout on the brick with text page and change the rendering js file in order to make it appear into my designated div tag. That took a lot of trial and error for this to work. Once I was able to get the brick position correctly, I began adding the description and price onto the page. I also add my shopping cart function .
+##3/9/2016
+1. Custom Models Database  
+I create a table for the custom models into the database. This table contains the location of the js file, description, name, price, and isVisible properety for each model.  I also create a default layout for the custom models page and the product listing of custom models. 
 
+2. Show and Hide Functionality on Admin Page  
+I also fix the show and hide functionality of existing models. Beforehand, the show and hide feature did not work after the admin logged off. Therefore, I add a isVisible property to each model, so that the show and hide button will set the value of the isVisible property of the model. 
+
+
+##3/2/2016
+1. Custom Models not rendering in the correct location  
+One annoying problem with the brickwithtext layout page was that the webgl rendering of the brick keep appearing on the bottom of the page. I had to change the layout on the brick with text page and change the rendering js file in order to make it appear into my designated div tag. That took a lot of trial and error for this to work. Once I was able to get the brick position correctly, I began adding the description and price onto the page. I also add my shopping cart function .
+
+2. Add Shopping Cart Functionality  
 For the shopping cart, I built the shopping cart page that allow user to add and delete item from the cart. It also shows the total price of all the items in the cart. Meanwhile, on the navigation bar, I added the shopping cart tab with a shopping cart icon that also updates with the number of items in the cart.
 
+3. Checkout page  
 Lastly, I built the checkout page that empties the shopping cart when the order is completed. 
 
+4. Deployment issues  
 For the deployment of the website, I first tried to deploy it, the website fail to load. I consulted Alexa for help, and she and I together tried to deploy the website. I later realized that apparently, Chris switched the default connection string last week. And finally, we were able to deploy the website. 
 
 
@@ -16,7 +28,7 @@ I attend the group meeting on Tuesday. I was not able to attend the Vidal meetin
 Will be out of town the whole week. Don't think I will have internet access much. 
 
 ##2/10/2016
-I make sure the unit testing is running on other people's laptops. I began making the upload form for the admin to upload products on database. 
+I make sure the unit testing is running on other people's laptops. I began researching how to make the shopping cart and upload features into our website. 
 
 ##02/03/2016
 I attended the team meeting yesterday. I was still unable to see the brick loading on my desktop. I only had a blue webgl screen, but it seemed to be working on Sagar's laptop. 
