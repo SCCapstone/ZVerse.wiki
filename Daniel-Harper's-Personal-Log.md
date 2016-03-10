@@ -1,3 +1,11 @@
+# 3/12/2016 Spring Break
+### 
+
+# 3/5/2016
+### Team Meeting (3/1/2016)
+* Meeting was focused on getting Chris's build working again before spring break
+* Personal Deliverables: None this week
+
 # 2/27/2016
 ### Base Documentation (2/26/2016)
 * I did the base documentation for the files I worked on in the previous post
