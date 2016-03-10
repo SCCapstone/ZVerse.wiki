@@ -1,5 +1,8 @@
+##3/17/2016
+Out of town this week, switched my work this week for my work during SB.
+
 ##3/10/2106
-Easiest to just look at the notes I created over Spring Break as I worked through all the new issues - [Notes](https://github.com/SCCapstone/ZVerse/wiki/Alexa-Notes-for-RC-Issues)
+I created a document with all of my notes from my progress this week, easier than repeating [Notes](https://github.com/SCCapstone/ZVerse/wiki/Alexa-Notes-for-RC-Issues)
 
 ##3/3/2016
 Had issues with database deployment again, reconfigured things, trial and error until exporting our database and publishing the website. Lots of random things for the beta release, since I had closed all issues assigned to me last week. Edited Sagar's pages with improvements, published website multiple times, fixed sizing issues with tabs, admin page displays list of available models, functional changes to brick page, tried to resize and move obj viewer, updated my code following Chris's in order to publish, editing Ming's database and updates to make it cleaner for website, deploying database again.
