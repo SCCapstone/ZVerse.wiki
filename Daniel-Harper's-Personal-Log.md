@@ -1,5 +1,7 @@
 # 3/12/2016 Spring Break
-### 
+### 3/12/2016
+* Lost all work time to work on App development class. Was not able to put time into 492 project
+* Personal Deliverables: None this week
 
 # 3/5/2016
 ### Team Meeting (3/1/2016)
