@@ -1,3 +1,7 @@
+### March 16
+
+Progress on tabbed interface, working on cart.
+
 ### Feb 24
 
 Ming did not attend. Says shopping cart is working.
