@@ -1,3 +1,8 @@
+# 3/19/2016
+### 3/19/2016
+* Began researching and testing how to change text font with limited success. Ran into the issue that once I was able to change the font, it became ridiculously small (just as Alexa said in the issue comments), and I could only switch on relaunching the entire project, not on the fly.
+* Personal Deliverables: Initial research and test for change font issue
+
 # 3/12/2016 Spring Break
 ### 3/12/2016
 * Lost all work time to work on App development class. Was not able to put time into 492 project
