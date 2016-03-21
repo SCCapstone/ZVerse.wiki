@@ -1,3 +1,6 @@
+##3/16/2016
+I have fixed the tab interface from the webpage. I have also began changing the database to include the inscription text and implementing the inscription text with the shopping cart. 
+ 
 ##3/9/2016
 1. Custom Models Database  
 I create a table for the custom models into the database. This table contains the location of the js file, description, name, price, and isVisible properety for each model.  I also create a default layout for the custom models page and the product listing of custom models. 
