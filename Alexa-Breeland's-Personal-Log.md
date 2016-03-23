@@ -1,3 +1,6 @@
+##3/24/2016
+This week I got the 3D text working and closed this issue and got the multiple fonts issue completed and closed this also.
+
 ##3/17/2016
 Out of town this week, switched my work this week for my work during SB.
 
