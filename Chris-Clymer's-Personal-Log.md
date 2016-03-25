@@ -1,3 +1,7 @@
+##3/23/2016
+
+Finally got it working on an older laptop I have. I've been looking at all the changes made to our project since I haven't been able to see it lately and researching Azure Blob Storage so the admin can upload javascript files to our deployed site.
+
 ##3/16/2016
 
 After many hours of troubleshooting I still haven't found the answer. None of the solutions online work for me. I get an occasional error with IIS Express, but otherwise get different SQL Server errors. I emailed our TA who was very helpful but still no solution.
