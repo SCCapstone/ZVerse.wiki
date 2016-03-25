@@ -1,3 +1,15 @@
+##3/16/2016
+
+After many hours of troubleshooting I still haven't found the answer. None of the solutions online work for me. I get an occasional error with IIS Express, but otherwise get different SQL Server errors. I emailed our TA who was very helpful but still no solution.
+
+##3/6/2016
+
+Now neither my branch or master will run and I have not made any changes. It tries to load but exits after a few minutes with SQL Server error. I haven't been able to find a successful solution online after trying many different things.
+
+##3/1/2016
+
+More issues have come up with SQL Server. Now I can run my personal branch, but master will not run after pulling new changes. Working on fixing the issue by researching errors as they come up.
+
 ##2/23/2016
 
 I finally solved my issues with SQL Server and fixed the web config file so my branch doesn't crash. I created the admin login and admin-only page. The admin page is blank for now and is only visible when logged in with zverseAdmin@zverse.com.
