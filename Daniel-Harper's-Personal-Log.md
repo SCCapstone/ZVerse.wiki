@@ -1,3 +1,8 @@
+# 3/26/2016
+### 3/23/2016
+* The issue I was prepared to work on, time permitting, has been completed and closed by my teammates. I don't have the knowledge to be of any help on the remaining issues. Suppose I will have to do a lot of the testing for the other team's project that my team will have to test soon.
+* Personal Deliverables: none
+
 # 3/19/2016
 ### 3/19/2016
 * Began researching and testing how to change text font with limited success. Ran into the issue that once I was able to change the font, it became ridiculously small (just as Alexa said in the issue comments), and I could only switch on relaunching the entire project, not on the fly.
