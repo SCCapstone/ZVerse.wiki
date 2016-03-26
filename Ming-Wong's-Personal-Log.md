@@ -1,8 +1,8 @@
 ##3/23/2016
-1. Shopping Cart and Custom Models Database 
+1. Shopping Cart and Custom Models Database   
 I have finally fixed one of our project bugs. I was able to get the inscription text for each model whenever the user add the model to the shopping cart. 
 
-2. Admin Page
+2. Admin Page  
 I allow the admin to edit the title and price of the model. I also make sure that the admin get to see the model preview and show/hide model correctly. 
 
 
