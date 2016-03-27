@@ -17,3 +17,5 @@ At first, I plan to use javascript for the toggling the show/hide feature. Howev
 
 ## Testdisplay page  
 The style and font of the text should automatically update whenever you click on the text. This is currently working only on the Mizzou Brick, not on the other two models. As mention earlier, add to cart button does save the inscription text into all the brick, product, and shopping cart database. 
+
+Update: apparently for the other two models, you need to delete the cache and history. This work for clemson plaque but not gamecock cube. I don't know why. 
