@@ -1,13 +1,16 @@
-##3/24/2016
+##4/3/2016
+Made improvements on the 3D text & multiple fonts issues that I closed last week. Got the object rotation working for another issue.
+
+##3/27/2016
 This week I got the 3D text working and closed this issue and got the multiple fonts issue completed and closed this also.
 
-##3/17/2016
+##3/20/2016
 Out of town this week, switched my work this week for my work during SB.
 
-##3/10/2106
+##3/13/2106
 I created a document with all of my notes from my progress this week, easier than repeating [Notes](https://github.com/SCCapstone/ZVerse/wiki/Alexa-Notes-for-RC-Issues)
 
-##3/3/2016
+##3/6/2016
 Had issues with database deployment again, reconfigured things, trial and error until exporting our database and publishing the website. Lots of random things for the beta release, since I had closed all issues assigned to me last week. Edited Sagar's pages with improvements, published website multiple times, fixed sizing issues with tabs, admin page displays list of available models, functional changes to brick page, tried to resize and move obj viewer, updated my code following Chris's in order to publish, editing Ming's database and updates to make it cleaner for website, deploying database again.
 
 ##2/28/2016
