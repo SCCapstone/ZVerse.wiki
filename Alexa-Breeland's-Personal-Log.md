@@ -1,5 +1,5 @@
 ##4/3/2016
-Made improvements on the 3D text & multiple fonts issues that I closed last week. Got the object rotation working for another issue.
+Made improvements on the 3D text & multiple fonts issues that I closed last week. Got the object rotation working for another issue, implemented a very simple zoom feature for this issue.
 
 ##3/27/2016
 This week I got the 3D text working and closed this issue and got the multiple fonts issue completed and closed this also.
