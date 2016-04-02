@@ -1,3 +1,12 @@
+##3/31/2016
+
+1. I helped figure out what was the upload button was not working on the website. Apparently, if there is nothing in the upload directory when we deploy on database, the directory will not exist. So this bug was fixed. 
+
+2. I helped Alexa figure out the font issue. Apparently, it was possible to just specify the font only in text form in the rendering js file without needing to download the font js file. 
+
+3. I also created a document that describe the progress I have made this week  
+[Notes](https://github.com/SCCapstone/ZVerse/wiki/Alexa-notes-for-RC-Issues)
+
 ##3/23/2016
 1. Shopping Cart and Custom Models Database   
 I have finally fixed one of our project bugs. I was able to get the inscription text for each model whenever the user add the model to the shopping cart. 
