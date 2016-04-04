@@ -1,12 +1,21 @@
+**Week of April, 3 2016:**
+I have the algorithm for moving the text but still issues relocating the lines due to hard coded initial location of the text. 
+
+**Week of March, 27 2016:**
+Still working on the issue with moving the 3D text. Stuck on location changes due to three lines of text being related to three different 3d objects. 
+
+**Week of March, 20 2016:**
+Researched into how to most effectively move the 3D text. 
+
+**Week of March, 13 2016:**
+Started researching on new issues as well as started making changes to the code to close the new issues. 
+
 **Week of March, 6 2016:**
-
-
-**Week of March, 6 2016:**
-
+Spring Break, looked at the new issues created by Dr. Vidal. 
 
 **Week of February, 28 2016:**
 
-Created additional models for the final beta release along with texts and everything. Met with the team discussed current stand on the project status. 
+Created additional models for the final beta release along with texts and everything. Met with the team to discuss current stand on the project status. 
 
 **Week of February, 22 2016:**
 
