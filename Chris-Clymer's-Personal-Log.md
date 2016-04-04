@@ -1,3 +1,7 @@
+##4/3/2016
+
+With help from the group, we figured out that the uploads weren't working on our azure site because the folder they were being sent to was empty and did not get deployed with the rest of the files. They are now saved to a different folder that has our other javascript files in them so uploading works successfully on our azure website. The uploaded files are stored in the database with other default parameters so that the new uploaded 3D model has full functionality on the site.
+
 ##3/23/2016
 
 Finally got it working on an older laptop I have. I've been looking at all the changes made to our project since I haven't been able to see it lately and researching Azure Blob Storage so the admin can upload javascript files to our deployed site.
