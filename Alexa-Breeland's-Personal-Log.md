@@ -1,3 +1,6 @@
+##4/10/2016
+I published the final website for RC1, and sent all information to Wandrlust they would need to begin testing our website. Began testing for QA milestone. I created 8 issues for the team we are testing. From our QA, I closed the 'font wont change' issue, the 'checkout runtime error' issue, and have fixed the 'cookies on logout' issue but am waiting on feedback, and have almost finished the 'forgot password' issue. 
+
 ##4/3/2016
 Made improvements on the 3D text & multiple fonts issues that I closed last week. Got the object rotation working for another issue, implemented a very simple zoom feature for this issue. Migrated the database and published the website. Made some modifications to help work out some bugs that came from publishing.
 
