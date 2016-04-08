@@ -2,7 +2,7 @@
 Whenever a user clicks the add to cart button on the custom object models, this will add a new product and brick with its inscription into the database. It does not matter whether the inscription is blank or not or is a duplicate.   
 Whenever a user click the add to cart button on catalogue page, this will not add anything to the database.   
 
-When user clicks on the custom object link, user goes to the testdisplay.aspx page, which allows user to edit. But this will make a new custom model on the database. Should I allow them to make a new one every time they edit or should I modify the existing one? One advantage of making a new one is that it allows customer to make different one and comparing it to the old one without deleting. Plus, this is the default way in the code. The other way requires writing an editpage.aspx and another set of c# code. Don't want to go this route. 
+When user clicks on the custom object link, user goes to the testdisplay.aspx page, which allows user to edit. This will make a new custom model on the database. One advantage of making a new one is that it allows customer to make different one and comparing it to the old one without deleting.  
 
 On the other hand, when user clicks on the product link, it goes to the product details page. 
 
