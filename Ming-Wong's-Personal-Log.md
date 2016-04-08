@@ -1,4 +1,11 @@
-##3/31/2016
+##4/13/2016
+I change the shopping cart to include shipping and tax information. I close the issue for the extra footer row on the shopping cart.  
+
+##4/6/2016
+I help the group to perform quality assurance on the ConTexual app.  
+I figure out the solution to the problem with checkout button runtime error issue. Apparently, it was caused by a missing parameter in the database connection string when Alexa deployed the website.
+
+##3/30/2016
 
 1. I helped figure out what was the upload button was not working on the website. Apparently, if there is nothing in the upload directory when we deploy on database, the directory will not exist. So this bug was fixed. 
 
