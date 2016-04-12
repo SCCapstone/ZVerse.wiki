@@ -1,3 +1,11 @@
+##4/11/2016
+
+I completed the password reset milestone which includes email verification when a user registers a new account and password reset button that sends them an email to reset it if they forget.
+
+##4/6/2016
+
+I added some new issues to ConTextual's project and assigned myself new issues from our list.
+
 ##4/3/2016
 
 With help from the group, we figured out that the uploads weren't working on our azure site because the folder they were being sent to was empty and did not get deployed with the rest of the files. They are now saved to a different folder that has our other javascript files in them so uploading works successfully on our azure website. The uploaded files are stored in the database with other default parameters so that the new uploaded 3D model has full functionality on the site.
