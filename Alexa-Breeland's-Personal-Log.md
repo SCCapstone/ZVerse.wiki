@@ -1,3 +1,6 @@
+##4/17/2016
+I closed two issues from the QA team, handling cookies & filtering by category on catalogue.
+
 ##4/10/2016
 I published the final website for RC1, and sent all information to Wandrlust they would need to begin testing our website. Began testing for QA milestone. I created 8 issues for the team we are testing. From our QA, I closed the 'font wont change' issue, the 'checkout runtime error' issue, and have fixed the 'cookies on logout' issue but am waiting on feedback, and have almost finished the 'forgot password' issue. 
 
