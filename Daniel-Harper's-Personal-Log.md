@@ -1,4 +1,22 @@
+# 4/16/2016
+### 4/10/2016
+* Began testing a teacher's view, but all issues I noticed had already been marked.
+* Personal Deliverables: Tested contextual's project... but no issues resulted.
+
+# 4/9/2016
+### 4/5/2016 - Other team testing
+* Began testing the project from team "contextual". There seemed to be a lot more bugs than anticipated. I added a few unique issues, but most of my team's issues were already known and essentially duplicates of contextual's issues. 
+* Personal Deliverables: Added issues for contextual's project development
+
+# 4/2/2016
+### 3/29/2016
+* Began testing why previous coding had not implemented coding, and full zoom functionality was working. Needed to clear the system cache to render the changes I had made. Took a few hours to set limits to keep the brick from intersecting with the camera. Full zoom functionality is working.
+* Personal Deliverables: Finished zoom functionality, and closed issue
+
 # 3/26/2016
+### 3/26/2016
+* Attempted to add zoom functionality to all 3 sample bricks. Works on the Mizzou brick, but changes don't seem to affect the USC or Clemson bricks
+* Personal Deliverables: Accomplished zoom functionality on one brick, but not the other two.
 ### 3/23/2016
 * The issue I was prepared to work on, time permitting, has been completed and closed by my teammates. I don't have the knowledge to be of any help on the remaining issues. Suppose I will have to do a lot of the testing for the other team's project that my team will have to test soon.
 * Personal Deliverables: none
