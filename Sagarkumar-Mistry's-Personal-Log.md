@@ -1,3 +1,9 @@
+Week of April, 17 2016:
+Created the Video for the Demo. Published the video to Youtube. 
+
+Week of April, 3 2016:
+Closed the Sample brick issue. Fixed the code such that Brick container would show up on top of the footer. 
+
 **Week of April, 3 2016:**
 I have the algorithm for moving the text but still issues relocating the lines due to hard coded initial location of the text. 
 
