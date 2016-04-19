@@ -4,6 +4,7 @@ Email: zverse123@gmail.com
 
 Password: Pa$$word1
 
+
 server zverse
 pwd Brick123
 
