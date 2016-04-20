@@ -1,3 +1,8 @@
+# 4/23/2016
+### 4/20/2016
+* Did a large amount of documentation and clean up on a large portion of the project. Some of the comments need to be filled out further by the rest of the team for accuracy.
+* Personal Deliverables: A large amount of documentation to help fulfill milestone 16
+
 # 4/16/2016
 ### 4/10/2016
 * Began testing a teacher's view, but all issues I noticed had already been marked.
