@@ -1,5 +1,5 @@
 ##4/24/2016 
-I embedded the video into the homepage, rearranged and made this look appropriate. I created the about us page with our info and github repo.
+I embedded the video into the homepage, completely restructured the homepage for aesthetic purposes. I created the about us page with our info and github repo, also changed for aesthetic reasons.
 
 ##4/17/2016
 I closed two issues from the QA team, handling cookies & filtering by category on catalogue.
