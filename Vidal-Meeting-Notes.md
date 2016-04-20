@@ -1,3 +1,7 @@
+### April 20
+
+Demo looks OK. Some bugs are still open.
+
 ### March 16
 
 Progress on tabbed interface, working on cart.
