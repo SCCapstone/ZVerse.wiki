@@ -1,3 +1,6 @@
+##4/18/2016
+I have begun to add documentation on all the program files. 
+
 ##4/13/2016
 I change the shopping cart to include shipping and tax information. I close the issue for the extra footer row on the shopping cart.  
 
