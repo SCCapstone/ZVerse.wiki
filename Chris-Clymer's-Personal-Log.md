@@ -1,6 +1,15 @@
+##4/24/2016
+
+Finished the navbar issue. It no longer covers content of our web page when the window size is smaller.
+I also added some comments to the files I have edited.
+
+##4/20/2016
+
+My SendGrid (email service) account was suspended because the account credentials were shown in the web config of our public github repo, so I had to change it back to private. I moved them from the web.config file and added the account and password keys to the Azure Portal so there won't be any problems on the deployed site.
+
 ##4/11/2016
 
-I completed the password reset milestone which includes email verification when a user registers a new account and password reset button that sends them an email to reset it if they forget.
+I closed the password reset issue which includes email verification when a user registers a new account and password reset button that sends them an email to reset it if they forget.
 
 ##4/6/2016
 
