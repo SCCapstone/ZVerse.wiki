@@ -1,3 +1,5 @@
+##4/25/2016
+Alexa finds a small bug with the cart total, so I fixed that. I continue to add documentation to all the files. 
 ##4/18/2016
 I have begun to add documentation on all the program files. 
 
