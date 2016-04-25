@@ -22,6 +22,7 @@
 ### 3/26/2016
 * Attempted to add zoom functionality to all 3 sample bricks. Works on the Mizzou brick, but changes don't seem to affect the USC or Clemson bricks
 * Personal Deliverables: Accomplished zoom functionality on one brick, but not the other two.
+
 ### 3/23/2016
 * The issue I was prepared to work on, time permitting, has been completed and closed by my teammates. I don't have the knowledge to be of any help on the remaining issues. Suppose I will have to do a lot of the testing for the other team's project that my team will have to test soon.
 * Personal Deliverables: none
