@@ -1,3 +1,6 @@
+##4/31/2016
+Had to make the repo private again for the email we have set up to work. Had a lot of issues with my branch, finally got it back working, redid work from last week. Set default values for text position sliders. Published the final version of the site. Edited/added to the behavioral tests. Added documentation for my code.
+
 ##4/24/2016 
 I embedded the video into the homepage, completely restructured the homepage for aesthetic purposes. I created the about us page with our info and github repo(made this public), also changed for aesthetic reasons.
 
