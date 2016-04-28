@@ -1,3 +1,6 @@
+##5/2/2016
+I have helped Alexa fix her broken branch. I began preparing for the demo. 
+
 ##4/25/2016
 Alexa finds a small bug with the cart total, so I fixed that. I continue to add documentation to all the files. 
 ##4/18/2016
