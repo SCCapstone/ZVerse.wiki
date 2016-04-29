@@ -1,7 +1,10 @@
-**Week of April, 17 2016:
+**Week of April, 24 2016:**
+Finished basic documentation for the code. 
+
+**Week of April, 17 2016:**
 Created the Video for the Demo. Cropped and edited the video. Published the video to Youtube. Implemented a brand new write text function for all the 3d models in order to move the text. The user is able to move the text lines in all the 3d models. 
 
-**Week of April, 3 2016:
+**Week of April, 3 2016:**
 Closed the Sample brick issue. Fixed the code such that Brick container would show up on top of the footer. 
 
 **Week of April, 3 2016:**
